@@ -1,7 +1,7 @@
 # Project Plan
 
 ## Main Objective
-Our main objective is to study the metabolic activity and gene expression in a number of bacteria found in the so called Dead Zones(DO) of the northern Gulf of Mexico(nGOM) during hypoxia. We aim in enriching our knowledge and improving our understanding about these organisms and their metabolic roles in the ecosystem. 
+Our main objective is to study the metabolic activity and gene expression in a number of bacteria found in the so called Dead Zones (DO) of the northern Gulf of Mexico (nGOM) during hypoxia. We aim in enriching our knowledge and improving our understanding about these organisms and their metabolic roles in the ecosystem. 
 
 ## Analyses
 Main analyses:
@@ -31,18 +31,19 @@ Extra Analyses:
    sequencing pipelines. It performs a modular set of analyses to generate a report that you can use to 
    have a quick impression of whether your data have any problems of which you should be aware before 
    doing any further analysis.
-2. **Reads preprocessing: Trimmomatic ~10 min,2 cores**
+2. **Reads preprocessing: Trimmomatic ~10 min, 2 cores**
 
    Trimmomatic is a fast, multithreaded command line tool that can be used to trim and crop Illumina (FASTQ) 
    data as well as to remove adapters.
-3. **Metagenomic Assembly: Megahit ~6 hours,2 cores**
+3. **Metagenomic Assembly: Megahit ~6 hours, 2 cores**
 
    Megahit is an assembler especially designed for large and complex metagenomics NGS reads.
-4. **Binning Assembly: Metabat ~30 min,2 cores**
+4. **Binning Assembly: Metabat ~30 min, 2 cores**
 
    Metabat is an automated metagenome binning software which integrates empirical probabilistic distances of 
    genome abundance and tetranucleotide frequency.
-5. **Quality check of assembly and bins: QUAST ~45 min,2 cores (Assembly evaluation) and CheckM ~2 hours,2 cores (Binning evaluation)**
+5. **Quality check of assembly and bins: QUAST ~45 min, 2 cores (Assembly evaluation) and CheckM ~2 hours,2 
+   cores (Binning evaluation)**
 
    QUAST evaluates how good is a newly generated genome assembly. It can work both with and without a 
    reference genome to compare with, and accepts multiple assemblies.
@@ -50,13 +51,13 @@ Extra Analyses:
    CheckM provides a set of tools for assessing the quality of genomes that is very useful when working 
    with metagenomes. It gives you several basic statistics of the genomes/bins, calculates the 
    estimated completeness and contamination, and gives you a rough taxonomic ID. 
-6. **Functional annotation: Prokka ~1 hour,2 cores**
+6. **Functional annotation: Prokka ~1 hour, 2 cores**
 
    Prokka is a software pipeline that combines different tools for the annotation of prokaryotic genomes. It 
    combines both structural and functional annotation by predicting and identifying genetic elements encoded 
    in the genome.
 7. **Analyses of activity (expression level) of 
-   different bins: BWA ~4-6 hours,2 cores**
+   different bins: BWA ~4-6 hours, 2 cores**
 
    BWA is a package for mapping low-divergent sequences against a reference genome, as long as they do not 
    contain an exon-intron structure. It will be extensively used across these labs to map reads against 
