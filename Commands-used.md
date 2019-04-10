@@ -37,4 +37,25 @@ HEADCROP:15 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 **Run fastqc**
 * fastqc RNA_trimmed/* -o results/
 
-**Run Assembly**
+**Bash Script for running Assembly**
+
+#!/bin/bash -l
+
+#SBATCH -A g2019003
+
+#SBATCH -p core
+
+#SBATCH -n 2
+
+#SBATCH -t 10:00:00
+
+#SBATCH -J assembly_second_run
+
+#SBATCH --mail-type=ALL
+
+#SBATCH --mail-user mail_example@hotmail.com
+
+module load bioinfo-tools
+module load megahit
+
+megahit -1 input_1.paired.trimmed.fastq.gz -2 input_2.paired.trimmed.fastq.gz -o /output_directory
