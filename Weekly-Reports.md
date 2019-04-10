@@ -6,5 +6,5 @@ Today we started by creating a folder, with the name "genome_analysis", in which
 
 * Lab 2
 
-Today we had to continue our RNA quality control check from previous lab. So, we ran the trimmomatic module for the untrimmed RNA files. In order to do so, we created a bash file, which we executed twice. We checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. Next step is the assembly
+Today we had to continue our RNA quality control check from previous lab. So, we ran the trimmomatic module for the untrimmed RNA files. In order to do so, we created a bash script, which we executed twice. We checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. Next step is the assembly. For that step we create and a new folder 
 
