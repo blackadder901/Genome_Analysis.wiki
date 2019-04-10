@@ -23,12 +23,14 @@
 
 **Bash Script for running Trimmomatic**
 
-dir =...
-                               
-out_dir =...
+dir=/home/georg/genome_analysis/analyses/trimmomatic_results/RNA/RNA_untrimmed
 
-java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE $dir/"input_file1" $dir/"input_file2" $out_dir/"output_file1_FP"\ 
-$out_dir/"output_file1_FU" $out_dir/"output_file2_FP" $out_dir/"output_file2_FU"\
+out_dir=/home/georg/genome_analysis/analyses/trimmomatic_results/RNA/RNA_trim_resutls
+
+java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE $dir/SRR4342139.1.fastq.gz $dir/SRR4342139.2.fastq.gz $out_dir/SRR4342139.1FP.fastq.gz $out_dir/SRR4342139.1FU.fastq.gz $out_dir/SRR4342139.2FP.fastq.gz $out_dir/SRR4342139.2UP.fastq.gz 
+HEADCROP:15 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+
+java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE $dir/SRR4342137.1.fastq.gz $dir/SRR4342137.2.fastq.gz $out_dir/SRR4342137.1FP.fastq.gz $out_dir/SRR4342137.1FU.fastq.gz $out_dir/SRR4342137.2FP.fastq.gz $out_dir/SRR4342137.2UP.fastq.gz 
 HEADCROP:15 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 **Create soft link**
@@ -36,6 +38,15 @@ HEADCROP:15 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 **Run fastqc**
 * fastqc RNA_trimmed/* -o results/
+
+**Create soft link**
+* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz
+
+* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
+
+* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/DNA_trimmed/SRR4342133_1.paired.trimmed.fastq.gz
+
+* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/DNA_trimmed/SRR4342133_2.paired.trimmed.fastq.gz
 
 **Bash Script for running Assembly**
 
@@ -53,9 +64,14 @@ HEADCROP:15 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 #SBATCH --mail-type=ALL
 
-#SBATCH --mail-user mail_example@hotmail.com
+#SBATCH --mail-user g_nikiforos@hotmail.com
 
 module load bioinfo-tools
 module load megahit
 
-megahit -1 input_1.paired.trimmed.fastq.gz -2 input_2.paired.trimmed.fastq.gz -o /output_directory
+megahit -1 SRR4342133_1.paired.trimmed.fastq.gz -2 SRR4342133_2.paired.trimmed.fastq.gz -o\
+/home/georg/genome_analysis/analyses/assembly/DNA/assembly_results_2133
+
+megahit -1 SRR4342129_1.paired.trimmed.fastq.gz -2 SRR4342129_2.paired.trimmed.fastq.gz -o\
+/home/georg/genome_analysis/analyses/assembly/DNA/assembly_results_2129
+
