@@ -2,9 +2,19 @@
 
 * Lab 1
 
-Today we started by creating a folder, with the name "genome_analysis", in which we will place all our data from the analyses. Our first analysis is to read the quality of our data by running the fastqc module. In order to do that, we created 2 soft links, connecting our home directory to our raw DNA and RNA data. Then we executed the fastqc command and got our results (The DNA is already trimmed, RNA isn't). Due to some missing RNA files we couldn't continue, so it was time to call it a day.
+Today we started by creating a folder, with the name "genome_analysis", in which we will place all our data from the analyses. 
+
+Our first task is to read the quality of the data by running the fastqc module. So, we created a folder to place the results called "fastqc_results", two sub-folders (DNA and RNA) and 2 soft links connecting our home directory to our raw DNA and RNA data.
+
+Then we executed the fastqc command and got our results (The DNA is already trimmed, RNA isn't). We can see the quality difference between RNA and DNA results and in order to fix that, we need to use trimmomatic, a trimming software tool.
+
+Due to some missing RNA files we couldn't continue, so it was time to call it a day.
 
 * Lab 2
 
-Today we had to continue our RNA quality control check from previous lab. So, we ran the trimmomatic module for the untrimmed RNA files. In order to do so, we created a bash script, which we executed twice. We checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. Next step is the assembly. For that step we create and a new folder 
+Today we had to continue our RNA quality control check from previous lab. 
+
+We created a folder called "trimmomatic_results" and a sub-folder (RNA). We ran the trimmomatic module for the untrimmed RNA files. In order to do so, we created a bash script, which we executed twice. We checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. 
+
+Next step is the assembly. For that step we created and a new folder called "assembly_results",a sub-folder (DNA), four soft links pointing in the raw DNA data and a bash script which we executed twice
 
