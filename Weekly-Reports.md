@@ -14,6 +14,8 @@ Due to some missing RNA files we couldn't continue, so it was time to call it a 
 
 Today we had to continue our RNA quality control check from previous lab. 
 
-We created a folder called "trimmomatic_results",a sub-folder (RNA) and a soft link pointing in the raw RNA data. We ran the trimmomatic module for the untrimmed RNA files. In order to do so, we created a bash script, which we executed twice (37_1 - 37_2, 39_1 - 39_2). We checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. 
+We created a folder called "trimmomatic_results",a sub-folder (RNA) and a soft link pointing in the raw RNA data. We ran the trimmomatic module for the untrimmed RNA files. In order to do so, we created a bash script, which we executed twice (37_1 - 37_2, 39_1 - 39_2).
+
+We created a new subfolder in the "fastqc_results" folder called "results_trim", a new soft link and we checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. 
 
 Next step was the assembly. For that step we created and a new folder called "assembly_results",a sub-folder (DNA), four soft links pointing in the raw DNA data and a bash script which we executed twice (29_1 - 29_2, 33_1 - 33_2). The megahit module created two separate output folders with the results.
