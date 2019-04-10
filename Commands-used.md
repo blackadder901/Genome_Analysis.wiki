@@ -60,7 +60,7 @@ HEADCROP:15 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 #SBATCH -t 10:00:00
 
-#SBATCH -J assembly_second_run
+#SBATCH -J assembly_run
 
 #SBATCH --mail-type=ALL
 
