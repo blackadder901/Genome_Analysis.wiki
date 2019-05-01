@@ -19,3 +19,8 @@ We created a folder called "trimmomatic_results",a sub-folder (RNA) and a soft l
 We created a new subfolder in the "fastqc_results" folder called "results_trim", a new soft link and we checked the quality with fastqc module again and we saw the quality improvement in our RNA trimmed files. 
 
 Next step was the assembly. For that step we created and a new folder called "assembly_results",a sub-folder (DNA), four soft links pointing in the raw DNA data and a bash script which we executed twice (29_1 - 29_2, 33_1 - 33_2). The megahit module created two separate output folders with the results.
+
+# 11/4 - 12/4
+
+* Lab 3
+
