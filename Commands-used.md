@@ -107,9 +107,9 @@ metaquast.py -o /home/georg/genome_analysis/analyses/quast_results/2133 /home/ge
 # Lab 4 - 12/4
 
 **Create soft link**
-* ln -s /home/georg/genome_analysis/analyses/assembly_results/DNA/assembly_results_2129/final.contigs.fa contigs_2129
+* ln -s  /home/georg/genome_analysis/analyses/assembly_results/DNA/assembly_results_2129/final.contigs.fa contigs_2129
 
-* ln -s /home/georg/genome_analysis/analyses/assembly_results/DNA/assembly_results_2133/final.contigs.fa contigs_2133
+* ln -s  /home/georg/genome_analysis/analyses/assembly_results/DNA/assembly_results_2133/final.contigs.fa contigs_2133
 
 **Load module**
 * module load MetaBat/2.12.1
