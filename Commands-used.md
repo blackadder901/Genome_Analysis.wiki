@@ -119,4 +119,34 @@ metaquast.py -o /home/georg/genome_analysis/analyses/quast_results/2133 /home/ge
 * metabat -i contigs_2129 -o /home/georg/genome_analysis/analyses/binning_results/2129 -t 2
 * metabat -i contigs_2133 -o /home/georg/genome_analysis/analyses/binning_results/2133 -t 2
 
+# Lab 5 - 24/4
+
+**Load module**
+* module load CheckM/1.0.12
+
+**Bash Script for running checkm**
+
+#!/bin/bash -l
+
+#SBATCH -A g2019003
+
+#SBATCH -p core
+
+#SBATCH -n 5
+
+#SBATCH -t 04:00:00
+
+#SBATCH -J checkm_run
+
+#SBATCH --mail-type=ALL
+
+#SBATCH --mail-user g_nikiforos@hotmail.com
+
+module load bioinfo-tools
+
+module load CheckM/1.0.12
+
+checkm lineage_wf -t 5 -x fa --reduced_tree /home/georg/genome_analysis/analyses/binning_results/results_2133/home/georg/genome_analysis/analyses/binning_evaluation_results/binning_2129
+
+checkm lineage_wf -t 5 -x fa --reduced_tree /home/georg/genome_analysis/analyses/binning_results/results_2133/home/georg/genome_analysis/analyses/binning_evaluation_results/binning_2133
 
