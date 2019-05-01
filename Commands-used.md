@@ -4,7 +4,7 @@
 * ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/DNA_trimmed/ 
 
 **Create soft link**
-* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/RNA_untrimmed/ --> Soft link
+* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/RNA_untrimmed/
 
 **Load module**
 * load module fastqc
@@ -19,7 +19,7 @@
 * load module trimmomatic
 
 **Create soft link**
-* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/RNA_untrimmed/ --> Soft link
+* ln -s /proj/g2019003/nobackup/private/4_Thrash_2017/RNA_untrimmed/
 
 **Bash Script for running Trimmomatic**
 
@@ -75,3 +75,34 @@ megahit -1 SRR4342133_1.paired.trimmed.fastq.gz -2 SRR4342133_2.paired.trimmed.f
 megahit -1 SRR4342129_1.paired.trimmed.fastq.gz -2 SRR4342129_2.paired.trimmed.fastq.gz -o\
 /home/georg/genome_analysis/analyses/assembly/DNA/assembly_results_2129
 
+
+# Lab 3 - 11/4
+
+**Load module**
+* load module quast
+
+**Bash Script for running metaquast**
+
+#!/bin/bash -l
+
+#SBATCH -A g2019003
+
+#SBATCH -p core
+
+#SBATCH -n 2
+
+#SBATCH -t 10:00:00
+
+#SBATCH -J quast_run
+
+#SBATCH --mail-type=ALL
+
+#SBATCH --mail-user g_nikiforos@hotmail.com
+
+module load bioinfo-tools
+
+module load quast
+
+metaquast.py -o /home/georg/genome_analysis/analyses/quast_results/2129 /home/georg/genome_analysis/analyses/assembly_results/DNA/assembly_results_2129/final.contigs.fa -1 SRR4342129_1.paired.trimmed.fastq.gz -2 SRR4342129_2.paired.trimmed.fastq.gz
+
+metaquast.py -o /home/georg/genome_analysis/analyses/quast_results/2133 /home/georg/genome_analysis/analyses/assembly_results/DNA/assembly_results_2133/final.contigs.fa -1 SRR4342133_1.paired.trimmed.fastq.gz -2 SRR4342133_2.paired.trimmed.fastq.gz
