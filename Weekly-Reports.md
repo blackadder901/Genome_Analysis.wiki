@@ -24,3 +24,9 @@ Next step was the assembly. For that step we created and a new folder called "as
 
 * Lab 3
 
+Next step in our analysis is the evaluation of our assembly. In order to do so we create a folder by the name of "assembly_evaluation_quast_results" and two sub-folders ("2129","2133") for the output results. We load the quast module and we ran twice the script for the assembly evaluation.
+
+* Lab 4
+
+After the assembly evaluation, we are ready to proceed to the classification of contigs into different organisms, also known as binning. For this step we create a folder called "binning_metabat_results" and two sub-folders for the output results ("results_metabat_2129","results_metabat_2133"). Apart from this, we create two soft links pointing to the megahit results (assembly). We load the module metabat and we ran it twice.
+
