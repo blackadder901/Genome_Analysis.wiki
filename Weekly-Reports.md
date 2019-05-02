@@ -30,3 +30,16 @@ Next step in our analysis is the evaluation of our assembly. In order to do so w
 
 After the assembly evaluation, we are ready to proceed to the classification of contigs into different organisms, also known as binning. For this step we create a folder called "binning_metabat_results" and two sub-folders for the output results ("results_metabat_2129","results_metabat_2133"). Apart from this, we create two soft links pointing to the megahit results (assembly). We load the module metabat and we ran it twice.
 
+# 24/4 - 25/4
+
+* Lab 5
+
+Next step is the binning evaluation and we are going to complete this task by running the CheckM software. We begin by creating a folder called "binning_evaluation_checkm_results" and two sub-folders for the output results ("binning_evaluation_2129_results","binning_evaluation_2133_results"). We load the CheckM module and we ran twice the script we created. After the completion of CheckM we can see the different organisms available in our bins.
+
+# 2/5
+
+* Lab 6
+
+Today we are going to annotate our bins. In order to do that we are going to use a tool called Prokka. We begin by creating a folder by the name of "annotation_prokka_results" and two sub-folders for the output results ("results_2129","results_2133"). Each of these output folders contain another two folders (bacteria, archaea).
+Our next step is to load the Prokka module and ran our script twice.
+
