@@ -53,18 +53,32 @@
 
 **2. Bash Script for running metabat**
 
-# Lab 5 - 24/4
+# Lab 5 - 24/4 - 25/4
 
-**1. Load module**
-* module load CheckM/1.0.12
-
-**2. Bash Script for running checkm**
+**1. Bash Script for running checkm**
 
 # Lab 6 - 2/5
 
-**1. Load module**
-* module load prokka/1.12-12547ca
+**1. Bash Script for running prokka**
 
-**2. Bash Script for running prokka**
+# Lab 7 - 7/5
 
+**1. Copy all bin .fa files in the folder bin_and_index_**
 
+*cp bin_1.fa ~/genome_analysis/analyses/mapping_bwa_results/bins_and_index/bin_and_index_1 -- Do this for all the bins from /home/georg/genome_analysis/analyses/bining_metabat_results/results
+
+**2. Bash Script for running bwa**
+
+# Lab 8 - 16/5
+
+**1. Copy all .faa files from annotation_prokka_results -- For all bins in both archaea and bacteria folders**
+
+*cp PROKKA_05102019.faa ~/genome_analysis/analyses/phylogeny_phylophlan_results/nsegata-phylophlan-1d174e34b2ae/input/metagenome/
+
+**2. Rename the .faa files**
+
+* mv PROKKA_05102019.faa abin_x.faa -- For archaea
+
+* mv PROKKA_05102019.faa bbin_x.faa -- For bacteria
+
+**3. Bash Script for running phylophlan**
