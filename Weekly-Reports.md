@@ -6,7 +6,7 @@ Today we started by creating a folder, with the name "genome_analysis" and a sub
 
 Our first task is to read the quality of our samples by running the fastqc module (with the help of trimmomatic module). So, we created a folder to place the results called "fastqc_trimmomatic_results", two sub-folders ("fastqc_results" and "trimmomatic_results") and 2 soft links connecting our home directory to our raw DNA and RNA data.
 
-We loaded,executed fastqc module and got our results (The DNA is already trimmed, RNA it is not). We can see the quality difference between RNA and DNA results and in order to fix that, we need to use trimmomatic, a trimming software tool. We create a script and we ran trimmomatic twice (37_1 - 37_2, 39_1 - 39_2) 
+We loaded,executed and got our results from the fastqc module (The DNA is already trimmed, RNA it is not). We can see the quality difference between RNA and DNA results and in order to fix that, we need to use trimmomatic, a trimming software tool. We create a script and we ran trimmomatic twice (37_1 - 37_2, 39_1 - 39_2) 
 for the untrimmed RNA files.
 
 The folder "fastqc_results" contains the results form the quality control for DNA and RNA (trimmed and untrimmed) and the folder "trimmomatic_results" contains the results of trimmomatic module (only RNA!!!) and the script we used to run the command.
