@@ -82,3 +82,13 @@
 * mv PROKKA_05102019.faa bbin_x.faa -- For bacteria
 
 **3. Bash Script for running phylophlan**
+
+# Lab 9 - 23/5
+
+**1. Convert .sam files to .bam files**
+
+* Bash script for sam_to_bam
+
+**2.Rename all files**
+
+* rename _37.bam _rna_37.bam *.bam*
