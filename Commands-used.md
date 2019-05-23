@@ -67,7 +67,7 @@
 
 *cp bin_1.fa ~/genome_analysis/analyses/mapping_bwa_results/bins_and_index/bin_and_index_1 -- Do this for all the bins from /home/georg/genome_analysis/analyses/bining_metabat_results/results
 
-**2. Bash Script for running bwa**
+**2. Bash Script for running bwa_sample37**
 
 # Lab 8 - 16/5
 
@@ -85,10 +85,16 @@
 
 # Lab 9 - 23/5
 
-**1. Convert .sam files to .bam files**
-
-* Bash script for sam_to_bam
+**1.Bash script to convert .sam files to .bam**
 
 **2.Rename all files**
 
 * rename _37.bam _rna_37.bam *.bam*
+
+**3. Bash script for bwa_sample39**
+
+**4.Rename all files**
+
+* rename _39.bam _rna_39.bam *.bam*
+
+
