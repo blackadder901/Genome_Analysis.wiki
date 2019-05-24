@@ -55,7 +55,7 @@ Next step of our analysis is mapping and we are going to use a software tool cal
 
 The folder "bins_and_index" contains our bin fasta files, and after the successful execution of BWA module the index database sequence files in fasta format.
 
-Once more, we need to apply BWA in all our bins and in order to do that we create a bash script
+Once more, we need to apply BWA for all bins per RNA sample (today we will complete RNA sample 37) and in order to do that we create a bash script
 
 The folder "sam_files" contains the output of BWA, a .sam file for each bin.
 
@@ -70,3 +70,8 @@ We create a folder called "phylogeny_phylophlan_results" and a sub-folder called
 In order to run this analysis, we need the .faa files for each bin from our previous annotation results. So, we create a sub-folder by the name "metagenome" inside the "input" folder and we copy each .faa file from our bins in this folder. After this step, we create a bash script in order to execute the phylophlan module.
 
 The folder "output" contains the results our analysis.
+
+# 23/5
+
+* Lab 9
+
