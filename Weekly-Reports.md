@@ -75,3 +75,8 @@ The folder "output" contains the results our analysis.
 
 * Lab 9
 
+Today we started by converting .sam files to .bam in the "folder mapping_bwa_results". We have to do this for 2 reason, firstly because sam files are very big and secondly if we want to run Htseq module we need to convert and sort them. Meanwhile, we executed bwa script for the 39 RNA sample.
+
+Moreover, we have to prepare some things for running htseq. We edited (nucleotide sequence removed) and copied the .gff files from annotation folder to a newly created folder by the name "read_counting_htseq_results", and created a soft link with all the .bam files (sorted) in order to run the htseq module.
+
+We create a bash script for Htseq module and an output folder for the results, which will contain the count reads for each .gff file
