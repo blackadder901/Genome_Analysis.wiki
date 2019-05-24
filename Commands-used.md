@@ -97,4 +97,23 @@
 
 * rename _39.bam _rna_39.bam *.bam*
 
+**4. Bash script for sorting bam files**
+
+**5. Edit .gff files - remove the nucleotide sequence**
+
+**6. Copy .gff files to read_counting_htseq_results directory**
+
+* cp PROKKA_05102019.gff ~/genome_analysis/analyses/read_counting_htseq_results/gff_files
+
+**7. Rename the .gff files**
+
+* mv PROKKA_05102019.faa abin_x.gff -- For archaea
+
+* mv PROKKA_05102019.faa bbin_x.gff -- For bacteria
+
+**8. Create soft link**
+* ln -s  /home/georg/genome_analysis/analyses/mapping_bwa_results/bam_files bam_files
+
+**9. Bash script for running htseq**
+
 
