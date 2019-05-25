@@ -35,11 +35,40 @@ As follows in this report, we present our results and conclusions for the follow
 
 #### Quality Check with FastQC
 
-As we know, it is recommended to evaluate the quality of our data before we perform any kind of analysis. That is why, and as we are working with reads, it's a good idea to use tools that asses the quality of our data and if needed to trim low quality parts. In this case we used the FastQC software to check the quality of DNA and RNA reads (We know that DNA is already trimmed and RNA is not). This tool performs a modular set of analyses to
-generate a report stating if our data have the sufficient quality in order to perform further tests or not.
+As we know, it is recommended to evaluate the quality of our data before we perform any kind of analysis. That is why, and as we are working with reads, it's a good idea to use tools that asses the quality of our data and if needed to trim low quality parts. In this case we used the FastQC software to check the quality of DNA and RNA reads (We know that DNA is already trimmed and RNA is not). This tool takes as input FASTQ files<sup>1</sup> and performs a modular set of analyses to generate a report stating if our data have the sufficient quality in order to perform further tests or not. 
+
+We will present only one sample per case (Trimmed DNA, Untrimmed RNA, Trimmed DNA). All our results regarding Quality check can be found [here](https://github.com/blackadder901/Genome_Analysis/tree/master/Results/fastqc_trimmomatic_results)
 
 * **Trimmed DNA**
 
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/fastqc_trimmomatic_results/Images/DNA%20(Trimmed)/2129_1_DNA.png?raw=true)
 
+We can see that all reads are of very good quality and have a score bigger than 30.
 
+* **Untrimmed RNA**
 
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/fastqc_trimmomatic_results/Images/RNA/Before%20Trimming/2137_RNA.png?raw=true)
+
+We can see that many reads have not acceptable scores, with many of them having scores below 20. This is happening due to the overlapping read clusters after the amplification phase during the illumina sequencing by synthesis technique. Ideally each fragment has even spacing before being bound to the flow-cell, but many times the spacing is disturbed, leading to errors<sup>2</sup>.
+
+To improve the quality of our RNA sample we used a tool called Trimmomatic. Trimmomatic takes as input single-end or paired-end Illumina reads and produces as output trimmed data with better quality scores. In our case, Illumina HiSeq produced paired-end reads, henceforth we used the pair-end mode Trimmomatic offers. This mode takes as input two files and produces four output files (2 for the 'paired' output
+where both reads survived the processing, and 2 for corresponding 'unpaired' output where a
+read survived, but the partner read did not).
+
+You can see the script we used for trimming our RNA samples [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Trimmomatic_script)
+
+After trimming our RNA samples, we got an acceptable result with all reads having scores above 30.
+
+* **Trimmed RNA**
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/fastqc_trimmomatic_results/Images/RNA/After%20Trimming/2139_1FP_RNA.png?raw=true)
+
+                                           2139_1_FP_RNA_Sample
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/fastqc_trimmomatic_results/Images/RNA/After%20Trimming/2139_1FU_RNA.png?raw=true)
+
+                                          2139_1_FU_RNA_Sample
+
+## References
+1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
+2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
