@@ -11,7 +11,7 @@ We performed this study in order to learn more about gene expression and the gen
 
 Our samples from six different locations contained ten liters of seawater, filtered with a peristaltic pump. Four of them represents hypoxic dissolved oxygen concentrations, whereas the remaining two represents oxic dissolved oxygen concetrations.  After filtering, DNA and RNA were extracted and sequenced separately with Illumina HiSeq 2000 Sequencing Systems generating 100 bp, paired-end reads.
 
-As follows in this report, we present our results and conclusions for the following analyses : 
+As follows in this report, we present our results and conclusions for the following analyses: 
 
 * Reads preprocessing: trimming + quality check 
 
