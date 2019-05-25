@@ -31,7 +31,7 @@ As follows in this report, we present our results and conclusions for the follow
 
 ***
 
-### Reads preprocessing: quality check + trimming 
+### Reads preprocessing: quality check & trimming 
 
 #### Quality Check with FastQC
 
