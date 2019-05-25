@@ -37,7 +37,7 @@ As follows in this report, we present our results and conclusions for the follow
 
 As we know, it is recommended to evaluate the quality of our data before we perform any kind of analysis. That is why, and as we are working with reads, it's a good idea to use tools that asses the quality of our data and if needed to trim low quality parts. In this case we used the FastQC software to check the quality of DNA and RNA reads (We know that DNA is already trimmed and RNA is not). This tool takes as input FASTQ files<sup>1</sup> and performs a modular set of analyses to generate a report stating if our data have the sufficient quality in order to perform further tests or not. 
 
-We will present only one sample per case (Trimmed DNA, Untrimmed RNA, Trimmed DNA). All our results regarding Quality check can be found [here] (https://github.com/blackadder901/Genome_Analysis/tree/master/Results/fastqc_trimmomatic_results)
+We will present only one sample per case (Trimmed DNA, Untrimmed RNA, Trimmed DNA). All our results regarding Quality check can be found [here](https://github.com/blackadder901/Genome_Analysis/tree/master/Results/fastqc_trimmomatic_results)
 
 * **Trimmed DNA**
 
