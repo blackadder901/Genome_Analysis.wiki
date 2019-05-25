@@ -28,3 +28,21 @@ As follows in this report, we present our results and conclusions for the follow
 * Analyses of activity (expression level and differential activity) of different bins
 
 * Basic phylogenetic placement of bins (Taxonomic ID).
+
+***
+
+### Reads preprocessing: quality check + trimming 
+
+#### Quality Check with FastQC
+
+As we know, it is recommended to evaluate the quality of our data before we perform any kind of analysis. That is why, and as we are working with reads, it's a good idea to use tools that asses the quality of our data and if needed to trim low quality parts. In this case we used the FastQC software to check the quality of DNA and RNA reads (We know that DNA is already trimmed and RNA is not). This tool performs a modular set of analyses to
+generate a report stating if our data have the sufficient quality in order to perform further tests or not.
+
+* **Trimmed DNA**
+
+
+
+
+
+
+
