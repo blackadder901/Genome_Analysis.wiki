@@ -1,4 +1,3 @@
-# Project Plan
 
 ## Main Objective
 Our main objective is to study the metabolic activity and gene expression in a number of bacteria found in the so called Dead Zones (DO) of the northern Gulf of Mexico (nGOM) during hypoxia. We aim in enriching our knowledge and improving our understanding about these organisms and their metabolic roles in the ecosystem. 
