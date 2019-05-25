@@ -69,6 +69,10 @@ After trimming our RNA samples, we got an acceptable result with all reads havin
 
                                           2139_1_FU_RNA_Sample
 
+***
+### Metagenome assembly
+ 
+
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
