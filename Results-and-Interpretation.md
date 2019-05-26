@@ -83,7 +83,62 @@ When Thrash et al. performed their assembly, they produced 28080 contigs of tota
 ***
 ### Metagenome evaluation
 
+In order to evaluate our newly generated assembly, we used Metaquast a tool based on Quast but specifically used for metagenomes. Metaquast compares assemblies based on alignments to close references and produces reports and plots with the resutls. You can see our script for the assembly evaluation [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Metaquast_script) 
 
+Metaquast reported the following : 
+
+| Genome statistics  | final.contigs |
+| ------------- | ------------- |
+| contigs (>= 0 bp)  | 640915  |
+| contigs (>= 1000 bp)  | 89148  |
+| contigs (>= 5000 bp)  | 5875 |
+| contigs (>= 10000 bp) | 1451 |
+| contigs (>= 25000 bp)  | 178 |
+| contigs (>= 50000 bp)  | 28 |
+| Largest contig  | 116963|
+| Total length | 331573141 |
+| Total length (>= 0 bp)  | 468165329  |
+| Total length (>= 1000 bp)  | 203782998  |
+| Total length (>= 5000 bp)  | 54328558 |
+| Total length (>= 10000 bp) | 24717684 |
+| Total length (>= 25000 bp)  | 6809038  |
+| Total length (>= 50000 bp)  | 1856138  |
+| N50  | 1335 |
+| N75 | 753 |
+| L50  | 56000  |
+| L75  | 140787  |
+
+Metaquast also reported the following closely related reference genomes found in our assembly: 
+
+* Synechococcus sp. KORDI-49
+
+| Genome statistics  | final.contigs |
+| ------------- | ------------- |
+| contigs (>= 0 bp)  | 876  |
+| contigs (>= 1000 bp)  | 110  |
+| contigs (>= 5000 bp)  | 6 |
+| contigs (>= 10000 bp) | 3 |
+| contigs (>= 25000 bp)  | 2 |
+| contigs (>= 50000 bp)  | 0 |
+| Largest contig  | 29069 |
+| Total length | 734264 |
+| Total length (>= 0 bp)  | 230657 |
+| Total length (>= 1000 bp)  | 203782998  |
+| Total length (>= 5000 bp)  | 92641 |
+| Total length (>= 10000 bp) | 75083 |
+| Total length (>= 25000 bp)  | 56054 |
+| Total length (>= 50000 bp)  | 0 |
+| N50  | 768 |
+| N75 | 610 |
+| L50  | 270 |
+| L75  | 540 |
+| GC (%) | 63.13 |
+
+Even though our assembly maps back to only one reference genome from Metaquast databases, doesn't mean that the assembly had low quality for the following reasons:
+
+* Metaquast uses a predefined number of databases. It is possible that the reference genomes the tool used were not a good match for our assembly. 
+
+* Our samples contained uncultivated bacteria, meaning that possible genomes in our samples may not yet be available in public databases. 
 
 
 ## References
