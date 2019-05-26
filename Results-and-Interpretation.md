@@ -153,6 +153,54 @@ Metabat formed 39 bins of 96098462 bases in total.
 
 ### Binning evaluation
 
+Next step is the evaluation of our bins. This involves getting basic statistics for each bin such as size and GC content, verifying if each bin represents a complete genome or only part of it, checking if you have only one genome per bin or if it still a mix of different organisms, and so on. 
+
+For this task we used CHeckM, a quality control tool which produces several reports regarding bins or genomes in a sample and calculates the estimated completeness and contamination. You can see the script we executed for binning evaluation [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/CheckM_script)
+
+CheckM reported the following:
+
+
+| Bin_ID | Marker Lineage | Contamination | Completeness | Contigs |
+|-------------|------------|------------|------------|------------|
+| bin_1         | p__Actinobacteria (UID1454)     | 0.00      | 27.66      | 154      |
+| bin_2         | k__Bacteria (UID2565)  | 1.63     | 68.51     | 610     |
+| bin_3         | root (UID1)     | 0.00       | 0.00       | 80      | 
+| bin_4        | k__Bacteria (UID2495) | 0.00     | 86.08     | 73     |
+| bin_5         | root (UID1)     | 0.00      | 0.00      | 50      |
+| bin_6         | k__Bacteria (UID2565) | 0.10     | 94.19     | 391     |
+| bin_7         | c__Gammaproteobacteria (UID4267)    | 1.34       | 61.56       | 389      |
+| bin_8         | f__Rhodobacteraceae (UID3340) | 0.77     | 50.62     | 364     |
+| bin_9         | k__Bacteria (UID3187)     | 3.42      | 79.81       | 324      |
+| bin_10         | k__Bacteria (UID203) | 0.00     | 8.21     | 91    |
+| bin_11         | root (UID1)     | 0.00      | 12.50      | 286      |
+| bin_12         | p__Cyanobacteria (UID2143) | 1.66     | 77.72     | 248     |
+| bin_13         | k__Bacteria (UID2565)     | 1.18      | 77.22       | 945      |
+| bin_14         | c__Gammaproteobacteria (UID4274) | 1.84     | 96.56     | 147    |
+| bin_15         | k__Bacteria (UID2982)      | 0.00      | 35.13      | 343      |
+| bin_16         | k__Bacteria (UID2565) | 7.54     | 73.99     | 472     |
+| bin_17         | k__Bacteria (UID203)     | 1.72      | 30.17      | 219      |
+| bin_18         | p__Euryarchaeota (UID3) | 0.80     | 35.62     | 126     |
+| bin_19         | p__Euryarchaeota (UID3)    | 32.60     | 73.21       | 517     |
+| bin_20         | o__Actinomycetales (UID1663) | 1.94     | 72.63     | 341     |
+| bin_21        | k__Bacteria (UID203)      | 101.47      | 90.23      | 961      |
+| bin_22         | k__Bacteria (UID2495) | 0.68     | 80.75     | 245     |
+| bin_23         | k__Bacteria (UID203)     | 0.00       | 6.90      | 69      |
+| bin_24        | k__Bacteria (UID1452)  | 0.00     | 25.48     | 148     |
+| bin_25         | k__Bacteria (UID203)     | 65.40       | 93.65      | 1059    |
+| bin_26       | k__Bacteria (UID1453) | 3.96     | 91.45    |  243   |
+| bin_27         | k__Archaea (UID2)     | 187.07      | 90.65      | 1253    |
+| bin_28        | k__Bacteria (UID2982) | 0.03     | 9.99     | 91     |
+| bin_29        | k__Bacteria (UID2565)     | 2.72      | 81.02      | 761      |
+| bin_30         | root (UID1) | 1007.11    | 100.00     | 3898     |
+| bin_31         | k__Bacteria (UID2495)     | 62.49     | Apple      | 335      |
+| bin_32         | k__Archaea (UID2) | 0.00     | 23.83      | 105     |
+| bin_33         | k__Archaea (UID2)     | 43.52      | 66.13      | 319      |
+| bin_34         | k__Bacteria (UID203) | 84.48     | 67.24     | 706     |
+| bin_35         | k__Bacteria (UID203)     | 19.91      | 91.38      | 393      |
+| bin_36         | k__Bacteria (UID2565) | 3.48     | 53.84     | 637     |
+| bin_37         | p__Euryarchaeota (UID3)     | 1.07      | 78.40      | 65      |
+| bin_38         | k__Bacteria (UID203)  | 29.79     | 68.40     | 549     |
+| bin_39         | k__Bacteria (UID2495)     | 8.74      | 62.10      | 462      |
 
 
 ## References
