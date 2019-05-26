@@ -141,6 +141,20 @@ Even though our assembly maps back to only one reference genome from Metaquast d
 * Our samples contained uncultivated bacteria, meaning that possible genomes in our samples may not yet be available in public databases. 
 
 
+***
+
+### Binning
+
+After assembling reads, we have to distinguish the different organisms that are present in our sample. For this task, we used Metabat, a metagenome binning softwarewhich integrates empirical probabilistic distances of genome abundance and tetranucleotide frequency.
+
+Metabat formed 39 bins of 96098462 bases in total.
+
+***
+
+### Binning evaluation
+
+
+
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
