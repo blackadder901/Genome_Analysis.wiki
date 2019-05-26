@@ -72,6 +72,17 @@ After trimming our RNA samples, we got an acceptable result with all reads havin
 ***
 ### Metagenome assembly
  
+After the quality control of our reads, we proceeded to the assembly of our samples. Genome assembly, is the process of aligning and merging small pieces of DNA into bigger ones with the aim of reconstructing the original DNA sequence. An assembler, uses reads in order to create contigs, contigs to create scaffolds and finally scaffolds to produce the reconstructed sequence.
+
+In order to perform our metagenomic assembly, we used a tool called Megahit, which is especially designed for large metagenomic reads. With the following settings: `--kmin-1pass`, we resulted in 640915 contigs of total 468165329 bp (min 200 bp, max 116963 bp, avg 730 bp, N50 821 bp). You can see our script for the metagenome assembly [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Assembly_script)
+
+When Thrash et al performed their assembly, produced 28080 contigs of total 217,715,956 bp a number much smaller than ours, as our metagenome assembly produced 640915 contigs. This difference is logical because we only used
+
+
+
+***
+### Metagenome evaluation
+
 
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
