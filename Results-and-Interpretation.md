@@ -157,7 +157,7 @@ Next step is the evaluation of our bins. This involves getting basic statistics 
 
 For this task we used CHeckM, a quality control tool which produces several reports regarding bins or genomes in a sample and calculates the estimated completeness and contamination. You can see the script we executed for binning evaluation [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/CheckM_script)
 
-CheckM reported the following:
+CheckM among others,reported the following:
 
 
 | Bin_ID | Marker Lineage | Contamination | Completeness | Contigs |
@@ -202,8 +202,14 @@ CheckM reported the following:
 | bin_38         | k__Bacteria (UID203)  | 29.79     | 68.40     | 549     |
 | bin_39         | k__Bacteria (UID2495)     | 8.74      | 62.10      | 462      |
 
+CheckM, identify the genes in a sequence, as it places a genome (in this case bins) on a tree and then by using phylogenetic analysis, classifies sets of genes that should be present in the genome. It takes into account the contamination and completeness of the sample. Those two values are estimated "by marker genes that are specific to a genome's inferred lineage within a reference genome tree"<sup>4</sup>. (Another value important for CheckM is Strain heterogeneity).
+Contamination and completeness are percentages indicating genome/bin quality. Contamination in a sample can be a result of multiple sources, including the samples themselves during selection or laboratory contamination. 
+
+Based on the above table, we have an initial, informative map about our sample. Even though a number of bins are unrecognizable (root (UID1)), we can see a basic taxonomic ID containing bacteria and archaea with many of them describing information such as phylum,class and order. We can use this output as a helper, when we try to reconstruct the phylogenetic tree of the samples.
+
 
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
 3. Dinghua Li et al. MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph. Bioinformatics. 2015 May 15;31(10):1674-6. doi: 10.1093/bioinformatics/btv033.
+4. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
