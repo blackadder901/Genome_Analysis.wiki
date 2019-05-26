@@ -208,6 +208,55 @@ Contamination and completeness are percentages indicating genome/bin quality. Co
 Based on the above table, we have an initial, informative map about our sample. Even though a number of bins are unrecognizable (root (UID1)), we can see a basic taxonomic ID containing bacteria and archaea with many of them describing information such as phylum,class and order. We can use this output as a helper, when we try to reconstruct the phylogenetic tree of the samples.
 
 
+***
+### Functional annotation
+
+Next step of our analysis is the annotation of the bins. Each bin contains, among others, genetic material where encodes into proteins. For annotation, we used Prokka, a tool that can recognize and label useful genomic information. You can find our script for Prokka [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Prokka_script)
+
+As we mentioned earlier, Prokka outputs a number of useful features regarding possible proteins in a sample. For each bin this tool found the following, among other:
+
+| Bin_ID | CDS | Contigs | bases | Contigs | tRNA | tmRNA | rRNA | Hypothetical proteins |
+|----------|---------|---------|---------|---------|---------|---------|---------|---------|
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+| bin_34   | k__Bact | 84.48   | 67.24   | 706     | 706     | 706     | 706     | 706     |
+
+
+
+
+
+
+
+
+
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
