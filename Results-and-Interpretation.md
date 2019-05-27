@@ -13,7 +13,7 @@ Our samples from six different locations contained ten liters of seawater, filte
 
 As follows in this report, we present our results and conclusions for the following analyses: 
 
-* Reads preprocessing: trimming & quality check 
+* Reads preprocessing: trimming & quality control 
 
 * Metagenome assembly
 
@@ -31,7 +31,7 @@ As follows in this report, we present our results and conclusions for the follow
 
 ***
 
-### Reads preprocessing: quality check & trimming 
+### Reads preprocessing: quality control & trimming 
 
 #### Quality Check with FastQC
 
