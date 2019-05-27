@@ -25,7 +25,7 @@ As follows in this report, we present our results and conclusions for the follow
 
 * Functional annotation
 
-* Analyses of activity (expression level and differential activity) of different bins
+* Analyses of activity (expression level & differential activity) of different bins
 
 * Basic phylogenetic placement of bins (Taxonomic ID).
 
@@ -262,6 +262,8 @@ Prokka with the help of external prediction tools can identify the position of g
 It is important to mention that our bins are mostly prokaryotic organisms (Bacteria and Archaea). Identifying genetic material in prokaryotes is a much easier process than in eukaryotes, as eykaryotic organisms are considered to be more complex, with a larger amount of coding (or non-coding) proteins and very rich in repetitive sequences ('low-complexity’ sequences and transposable elements)<sup>6</sup>.
 
 
+***
+### Analyses of activity (expression level & differential activity) of different bins
 
 
 
