@@ -74,9 +74,9 @@ After trimming our RNA samples, we got an acceptable result with most of ours re
  
 After the quality control of our reads, we proceeded to the assembly of our samples. Genome assembly, is the process of aligning and merging small pieces of DNA into bigger ones with the aim of reconstructing the original DNA sequence. An assembler, uses reads in order to create contigs, contigs to create scaffolds and finally scaffolds to produce the reconstructed sequence.
 
-In order to perform our metagenomic assembly, we used a tool called Megahit, which is especially designed for large metagenomic reads<sup>3</sup>. With the following settings: `--kmin-1pass`, we resulted in 640915 contigs of total 468165329 bp (min 200 bp, max 116963 bp, avg 730 bp, N50 821 bp). You can see our script for the metagenome assembly [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Assembly_script)
+In order to perform our metagenomic assembly, we used a tool called Megahit, which is especially designed for large metagenomic reads<sup>3</sup>. With the following settings: `--kmin-1pass`, we resulted in 640915 contigs of total 468,165,329 bp (min 200 bp, max 116,963 bp, avg 730 bp, N50 821 bp). You can see our script for the metagenome assembly [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Assembly_script)
 
-When Thrash et al. performed their assembly, they produced 28080 contigs of total 217,715,956 bp a number much smaller than ours, as our metagenome assembly produced 640915 contigs. In order to interpret this difference in contigs number, we have to focus on the samples. We only used a portion of the actual sample, whereas Thrash et al. used all six samples in their analysis. With a larger amount of information, an assembler will produce less in number but larger contigs, instead we produced a bigger number of contigs but smaller in size. Based on that, we can say that, even though there is a significant difference in the contigs numbers, our result is acceptable.
+When Thrash et al. performed their assembly, they produced 28,080 contigs of total 217,715,956 bp a number much smaller than ours, as our metagenome assembly produced 640,915 contigs. In order to interpret this difference in contigs number, we have to focus on the samples. We only used a portion of the actual sample, whereas Thrash et al. used all six samples in their analysis. With a larger amount of information, an assembler will produce less in number but larger contigs, instead we produced a bigger number of contigs but smaller in size. Based on that, we can say that, even though there is a significant difference in the contigs numbers, our result is acceptable.
 
 
 
@@ -89,24 +89,24 @@ Metaquast reported the following :
 
 | Genome statistics  | final.contigs |
 | ------------- | ------------- |
-| contigs (>= 0 bp)  | 640915  |
-| contigs (>= 1000 bp)  | 89148  |
-| contigs (>= 5000 bp)  | 5875 |
-| contigs (>= 10000 bp) | 1451 |
+| contigs (>= 0 bp)  | 640,915  |
+| contigs (>= 1000 bp)  | 89,148  |
+| contigs (>= 5000 bp)  | 5,875 |
+| contigs (>= 10000 bp) | 1,451 |
 | contigs (>= 25000 bp)  | 178 |
 | contigs (>= 50000 bp)  | 28 |
-| Largest contig  | 116963|
-| Total length | 331573141 |
-| Total length (>= 0 bp)  | 468165329  |
-| Total length (>= 1000 bp)  | 203782998  |
-| Total length (>= 5000 bp)  | 54328558 |
-| Total length (>= 10000 bp) | 24717684 |
-| Total length (>= 25000 bp)  | 6809038  |
-| Total length (>= 50000 bp)  | 1856138  |
+| Largest contig  | 116,963|
+| Total length | 331,573,141 |
+| Total length (>= 0 bp)  | 468,165,329  |
+| Total length (>= 1000 bp)  | 203,782,998  |
+| Total length (>= 5000 bp)  | 54,328,558 |
+| Total length (>= 10000 bp) | 24,717,684 |
+| Total length (>= 25000 bp)  | 6,809,038  |
+| Total length (>= 50000 bp)  | 1,856,138  |
 | N50  | 1335 |
 | N75 | 753 |
-| L50  | 56000  |
-| L75  | 140787  |
+| L50  | 56,000  |
+| L75  | 140,787  |
 
 Metaquast also reported the following closely related reference genomes found in our assembly: 
 
@@ -120,13 +120,13 @@ Metaquast also reported the following closely related reference genomes found in
 | contigs (>= 10000 bp) | 3 |
 | contigs (>= 25000 bp)  | 2 |
 | contigs (>= 50000 bp)  | 0 |
-| Largest contig  | 29069 |
-| Total length | 734264 |
-| Total length (>= 0 bp)  | 230657 |
-| Total length (>= 1000 bp)  | 203782998  |
-| Total length (>= 5000 bp)  | 92641 |
-| Total length (>= 10000 bp) | 75083 |
-| Total length (>= 25000 bp)  | 56054 |
+| Largest contig  | 29,069 |
+| Total length | 734,264 |
+| Total length (>= 0 bp)  | 230,657 |
+| Total length (>= 1000 bp)  | 203,782,998  |
+| Total length (>= 5000 bp)  | 92,641 |
+| Total length (>= 10000 bp) | 75,083 |
+| Total length (>= 25000 bp)  | 56,054 |
 | Total length (>= 50000 bp)  | 0 |
 | N50  | 768 |
 | N75 | 610 |
@@ -145,9 +145,9 @@ Even though our assembly maps back to only one reference genome from Metaquast d
 
 ### Binning
 
-After assembling reads, we have to distinguish the different organisms that are present in our sample. For this task, we used Metabat, a metagenome binning softwarewhich integrates empirical probabilistic distances of genome abundance and tetranucleotide frequency.
+After assembling reads, we have to distinguish the different organisms that are present in our sample. For this task, we used Metabat, a metagenome binning software which integrates empirical probabilistic distances of genome abundance and tetranucleotide frequency.
 
-Metabat formed 39 bins of 96098462 bases in total.
+Metabat formed 39 bins of 96,098,462 bases in total.
 
 ***
 
@@ -205,7 +205,7 @@ CheckM among others,reported the following:
 CheckM, identify the genes in a sequence, as it places a genome (in this case bins) on a tree and then by using phylogenetic analysis, classifies sets of genes that should be present in the genome. It takes into account the contamination and completeness of the sample. Those two values are estimated "by marker genes that are specific to a genome's inferred lineage within a reference genome tree"<sup>4</sup>. (Another value important for CheckM is Strain heterogeneity).
 Contamination and completeness are percentages indicating genome/bin quality. Contamination in a sample can be a result of multiple sources, including the samples themselves during selection or laboratory contamination. 
 
-Based on the above table, we have an initial, informative map about our sample. Even though a number of bins are unrecognizable (root (UID1)), we can see a basic taxonomic ID containing bacteria and archaea with many of them describing information such as phylum,class and order. We can use this output as a helper, when we try to reconstruct the phylogenetic tree of the samples.
+Based on the above table, we have an initial, informative map about our sample. Even though a number of bins are unrecognizable (root (UID1)), we can see a basic taxonomic ID containing bacteria and archaea with many of them describing information such as phylum, class and order. We can use this output as a helper, when we try to reconstruct the phylogenetic tree of the samples.
 
 
 ***
@@ -217,45 +217,45 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 
 | Bin_ID   | Domain  | CDS     | Contigs | bases   | tRNA    | tmRNA   |rRNA     |Hypothetical proteins |
 |----------|---------|---------|---------|---------|---------|---------|---------|---------|
-| bin_1    | Bacteria| 599     | 154     | 546193  | 16      |  -      |   -     | 281     |
-| bin_2    | Bacteria| 2226    | 610     | 546193  | 11      |  1      |   2     | 1132    |
-| bin_3    | Bacteria| 280     | 80      | 291748  | 4       |  -      |   -     | 158     |
-| bin_4    | Bacteria| 1451    | 73      | 1614158 | 25      |  1      |   1     | 559     |
-| bin_5    | Bacteria| 221     | 50      | 221657  | 2       |  1      |   -     | 168     |
-| bin_6    | Bacteria| 2642    | 391     | 3366855 | 44      |  1      |   -     | 1219    |
-| bin_7    | Bacteria| 1888    | 389     | 1918796 | 7       |  -      |   -     | 761     |
-| bin_8    | Bacteria| 1463    | 364     | 1535897 | 10      |  -      |   -     | 484     |
-| bin_9    | Bacteria| 2327    | 324     | 2506427 | 24      |  -      |   -     | 932     |
-| bin_10   | Bacteria| 263     | 91      | 297785  | 1       |  -      |   -     | 108     |
-| bin_11   | Bacteria| 944     | 286     | 1081942 | 5       |  -      |   -     | 410     |
-| bin_12   | Bacteria| 1961    | 248     | 1581576 | 26      |  1      |   -     | 969     |
-| bin_13   | Bacteria| 4711    | 945     | 5843633 | 41      |  -      |   -     | 2883    |
-| bin_14   | Bacteria| 2438    | 147     | 2488542 | 30      |  1      |   1     | 832     |
-| bin_15   | Bacteria| 1298    | 343     | 1287455 | 11      |  -      |   -     | 775     |
-| bin_16   | Bacteria| 1816    | 472     | 2290140 | 21      |  -      |   1     | 797     |
-| bin_17   | Bacteria| 759     | 219     | 800915  | 2       |  -      |   -     | 245     |
-| bin_18   | Archaea | 571     | 126     | 606727  | 11      |  -      |   -     | 326     |
-| bin_19   | Archaea | 2577    | 517     | 2666287 | 45      |  -      |   -     | 1734    |
-| bin_20   | Bacteria| 1779    | 341     | 1798163 | 26      |  1      |   -     | 767     |
-| bin_21   | Bacteria| 4907    | 961     | 4876190 | 38      |  -      |   -     | 1678    |
-| bin_22   | Bacteria| 1374    | 245     | 1518426 | 28      |  1      |   1     | 541     |
-| bin_23   | Bacteria| 217     | 69      | 229231  | 3       |  -      |   -     | 121     |
-| bin_24   | Bacteria| 486     | 148     | 544285  |  6      |  -      |   -     | 183     |
-| bin_25   | Bacteria| 5433    | 1059    | 5134008 | 57      |  1      |   -     | 3462    |
-| bin_26   | Bacteria| 2324    | 243     | 2398337 | 42      |  1      |   1     | 737     |
-| bin_27   | Archaea | 4953    | 1253    | 5825203 | 79      |  -      |   -     | 3028    |
-| bin_28   | Bacteria| 307     | 91      | 306297  | 3       |  -      |   -     | 167     |
-| bin_29   | Bacteria| 3620    | 761     | 4747783 | 35      |  1      |   -     | 1932    |
-| bin_30   | Bacteria| 16606   | 3898    | 16936861| 281     |  8      |   1     | 6105    |
-| bin_31   | Bacteria| 1667    | 335     | 1853862 | 10      |  -      |   -     | 737     |
-| bin_32   | Archaea | 397     | 105     | 387007  | 1       |  -      |   -     | 265     |
-| bin_33   | Archaea | 1769    | 319     | 1503966 | 24      |  -      |   1     | 981     |
-| bin_34   | Bacteria| 3387    | 706     | 2984538 | 51      |  1      |   1     | 1680    |
-| bin_35   | Bacteria| 2288    | 393     | 2389386 | 30      |  -      |   2     | 744     |
-| bin_36   | Bacteria| 2523    | 637     | 2732914 | 34      |  1      |   1     | 1512    |
-| bin_37   | Archaea | 1269    | 65      | 1504604 | 41      |  -      |   2     | 666     |
-| bin_38   | Bacteria| 2116    | 549     | 2232310 | 15      |  1      |   -     | 863     |
-| bin_39   | Bacteria| 2266    | 462     | 2327820 | 19      |  -      |   -     | 1145    |
+| bin_1    | Bacteria| 599     | 154     | 546,193  | 16      |  -      |   -     | 281     |
+| bin_2    | Bacteria| 2226    | 610     | 546,193  | 11      |  1      |   2     | 1132    |
+| bin_3    | Bacteria| 280     | 80      | 291,748  | 4       |  -      |   -     | 158     |
+| bin_4    | Bacteria| 1451    | 73      | 1,614,158 | 25      |  1      |   1     | 559     |
+| bin_5    | Bacteria| 221     | 50      | 221,657  | 2       |  1      |   -     | 168     |
+| bin_6    | Bacteria| 2642    | 391     | 3,366,855 | 44      |  1      |   -     | 1219    |
+| bin_7    | Bacteria| 1888    | 389     | 1,918,796 | 7       |  -      |   -     | 761     |
+| bin_8    | Bacteria| 1463    | 364     | 1,535,897 | 10      |  -      |   -     | 484     |
+| bin_9    | Bacteria| 2327    | 324     | 2,506,427 | 24      |  -      |   -     | 932     |
+| bin_10   | Bacteria| 263     | 91      | 297,785  | 1       |  -      |   -     | 108     |
+| bin_11   | Bacteria| 944     | 286     | 1,081,942 | 5       |  -      |   -     | 410     |
+| bin_12   | Bacteria| 1961    | 248     | 1,581,576 | 26      |  1      |   -     | 969     |
+| bin_13   | Bacteria| 4711    | 945     | 5,843,633 | 41      |  -      |   -     | 2883    |
+| bin_14   | Bacteria| 2438    | 147     | 2,488,542 | 30      |  1      |   1     | 832     |
+| bin_15   | Bacteria| 1298    | 343     | 1,287,455 | 11      |  -      |   -     | 775     |
+| bin_16   | Bacteria| 1816    | 472     | 2,290,140 | 21      |  -      |   1     | 797     |
+| bin_17   | Bacteria| 759     | 219     | 800,915  | 2       |  -      |   -     | 245     |
+| bin_18   | Archaea | 571     | 126     | 606,727  | 11      |  -      |   -     | 326     |
+| bin_19   | Archaea | 2577    | 517     | 2,666,287 | 45      |  -      |   -     | 1734    |
+| bin_20   | Bacteria| 1779    | 341     | 1,798,163 | 26      |  1      |   -     | 767     |
+| bin_21   | Bacteria| 4907    | 961     | 4,876,190 | 38      |  -      |   -     | 1678    |
+| bin_22   | Bacteria| 1374    | 245     | 1,518,426 | 28      |  1      |   1     | 541     |
+| bin_23   | Bacteria| 217     | 69      | 229,231  | 3       |  -      |   -     | 121     |
+| bin_24   | Bacteria| 486     | 148     | 544,285  |  6      |  -      |   -     | 183     |
+| bin_25   | Bacteria| 5433    | 1059    | 5,134,008 | 57      |  1      |   -     | 3462    |
+| bin_26   | Bacteria| 2324    | 243     | 2,398,337 | 42      |  1      |   1     | 737     |
+| bin_27   | Archaea | 4953    | 1253    | 5,825,203 | 79      |  -      |   -     | 3028    |
+| bin_28   | Bacteria| 307     | 91      | 306,297  | 3       |  -      |   -     | 167     |
+| bin_29   | Bacteria| 3620    | 761     | 4,747,783 | 35      |  1      |   -     | 1932    |
+| bin_30   | Bacteria| 16606   | 3898    | 16,936,861| 281     |  8      |   1     | 6105    |
+| bin_31   | Bacteria| 1667    | 335     | 1,853,862 | 10      |  -      |   -     | 737     |
+| bin_32   | Archaea | 397     | 105     | 387,007  | 1       |  -      |   -     | 265     |
+| bin_33   | Archaea | 1769    | 319     | 1,503,966 | 24      |  -      |   1     | 981     |
+| bin_34   | Bacteria| 3387    | 706     | 2,984,538 | 51      |  1      |   1     | 1680    |
+| bin_35   | Bacteria| 2288    | 393     | 2,389,386 | 30      |  -      |   2     | 744     |
+| bin_36   | Bacteria| 2523    | 637     | 2,732,914 | 34      |  1      |   1     | 1512    |
+| bin_37   | Archaea | 1269    | 65      | 1,504,604 | 41      |  -      |   2     | 666     |
+| bin_38   | Bacteria| 2116    | 549     | 2,232,310 | 15      |  1      |   -     | 863     |
+| bin_39   | Bacteria| 2266    | 462     | 2,327,820 | 19      |  -      |   -     | 1145    |
 
 Prokka with the help of external prediction tools can identify the position of genetic material within contigs and then compare the result in well-known databases. Initially, it predicts Coding sequences (CDS), Ribosomal RNA genes (rRNA), Transfer RNA genes, Signal leader peptides and Non-coding RNA and after the identification phase, associates the result with a large number of protein sequence databases<sup>5</sup>. In the case where, no matches are found in any database, Prokka labels the specific sequence as "hypothetical protein".
 
