@@ -57,7 +57,7 @@ read survived, but the partner read did not).
 
 You can see the script we used for trimming our RNA samples [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Trimmomatic_script)
 
-After trimming our RNA samples, we got an acceptable result with all reads having scores above 30.
+After trimming our RNA samples, we got an acceptable result with most of ours reads having scores above 30.
 
 * **Trimmed RNA**
 
