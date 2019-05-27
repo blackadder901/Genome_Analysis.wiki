@@ -257,8 +257,9 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 | bin_38   | Bacteria| 2116    | 549     | 2232310 | 15      |  1      |   -     | 863     |
 | bin_39   | Bacteria| 2266    | 462     | 2327820 | 19      |  -      |   -     | 1145    |
 
+Prokka with the help of external prediction tools can identify the position of genetic material within contigs and then compare the result in well-known databases. Initially, it predicts Coding sequences (CDS), Ribosomal RNA genes (rRNA), Transfer RNA genes, Signal leader peptides and Non-coding RNA and after the identification phase, associates the result with a large number of protein sequence databases<sup>5</sup>. In the case where, no matches are found in any database, Prokka labels the specific sequence as "hypothetical protein".
 
-
+It is important to mention that our bins are mostly prokaryotic organisms (Bacteria and Archaea). Identifying genetic material in prokaryotes is a much easier process than in eukaryotes, as eykaryotic organisms are considered to be more complex, with a larger amount of coding (or non-coding) proteins and very rich in repetitive sequences ('low-complexity’ sequences and transposable elements)<sup>6</sup>.
 
 
 
@@ -269,3 +270,5 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
 3. Dinghua Li et al. MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph. Bioinformatics. 2015 May 15;31(10):1674-6. doi: 10.1093/bioinformatics/btv033.
 4. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
+5. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
+6. Mark Yandell et al. A beginner’s guide to eukaryotic genome annotation. Nat Rev Genet. 2012 Apr 18;13(5):329-42. doi: 10.1038/nrg3174.
