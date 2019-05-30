@@ -25,7 +25,7 @@ As follows in this report, we present our results and conclusions for the follow
 
 * Functional annotation
 
-* Analyses of activity (expression level & differential activity) of different bins
+* Analyses of activity (expression level & differential expression) of different bins
 
 * Basic phylogenetic placement of bins (Taxonomic ID).
 
@@ -162,45 +162,45 @@ CheckM among others,reported the following:
 
 | Bin_ID | Marker Lineage | Contamination | Completeness | Contigs |
 |-------------|------------|------------|------------|------------|
-| bin_1       | p__Actinobacteria (UID1454)  | 0.00      | 27.66      | 154      |
-| bin_2         | k__Bacteria (UID2565)  | 1.63     | 68.51     | 610     |
-| bin_3         | root (UID1)     | 0.00       | 0.00       | 80      | 
-| bin_4        | k__Bacteria (UID2495) | 0.00     | 86.08     | 73     |
-| bin_5         | root (UID1)     | 0.00      | 0.00      | 50      |
-| bin_6         | k__Bacteria (UID2565) | 0.10     | 94.19     | 391     |
-| bin_7         | c__Gammaproteobacteria (UID4267)    | 1.34       | 61.56       | 389      |
-| bin_8         | f__Rhodobacteraceae (UID3340) | 0.77     | 50.62     | 364     |
-| bin_9         | k__Bacteria (UID3187)     | 3.42      | 79.81       | 324      |
-| bin_10         | k__Bacteria (UID203) | 0.00     | 8.21     | 91    |
-| bin_11         | root (UID1)     | 0.00      | 12.50      | 286      |
-| bin_12         | p__Cyanobacteria (UID2143) | 1.66     | 77.72     | 248     |
-| bin_13         | k__Bacteria (UID2565)     | 1.18      | 77.22       | 945      |
+| bin_1          | p__Actinobacteria (UID1454)  | 0.00   | 27.66      | 154 |
+| bin_2          | k__Bacteria (UID2565)     | 1.63      | 68.51      | 610 |
+| bin_3          | root (UID1)               | 0.00      | 0.00       | 80  | 
+| bin_4          | k__Bacteria (UID2495)     | 0.00      | 86.08      | 73  |
+| bin_5          | root (UID1)               | 0.00      | 0.00       | 50  |
+| bin_6          | k__Bacteria (UID2565)     | 0.10      | 94.19      | 391 |
+| bin_7          | c__Gammaproteobacteria (UID4267)    | 1.34         | 61.56       | 389      |
+| bin_8          | f__Rhodobacteraceae (UID3340) | 0.77  | 50.62      | 364 |
+| bin_9          | k__Bacteria (UID3187)     | 3.42      | 79.81      | 324 |
+| bin_10         | k__Bacteria (UID203)      | 0.00      | 8.21       | 91  |
+| bin_11         | root (UID1)               | 0.00      | 12.50      | 286 |
+| bin_12         | p__Cyanobacteria (UID2143)| 1.66      | 77.72      | 248 |
+| bin_13         | k__Bacteria (UID2565)     | 1.18      | 77.22      | 945 |
 | bin_14         | c__Gammaproteobacteria (UID4274) | 1.84     | 96.56     | 147    |
-| bin_15         | k__Bacteria (UID2982)      | 0.00      | 35.13      | 343      |
-| bin_16         | k__Bacteria (UID2565) | 7.54     | 73.99     | 472     |
-| bin_17         | k__Bacteria (UID203)     | 1.72      | 30.17      | 219      |
-| bin_18         | p__Euryarchaeota (UID3) | 0.80     | 35.62     | 126     |
-| bin_19         | p__Euryarchaeota (UID3)    | 32.60     | 73.21       | 517     |
-| bin_20         | o__Actinomycetales (UID1663) | 1.94     | 72.63     | 341     |
-| bin_21        | k__Bacteria (UID203)      | 101.47      | 90.23      | 961      |
-| bin_22         | k__Bacteria (UID2495) | 0.68     | 80.75     | 245     |
-| bin_23         | k__Bacteria (UID203)     | 0.00       | 6.90      | 69      |
-| bin_24        | k__Bacteria (UID1452)  | 0.00     | 25.48     | 148     |
-| bin_25         | k__Bacteria (UID203)     | 65.40       | 93.65      | 1059    |
-| bin_26       | k__Bacteria (UID1453) | 3.96     | 91.45    |  243   |
-| bin_27         | k__Archaea (UID2)     | 187.07      | 90.65      | 1253    |
-| bin_28        | k__Bacteria (UID2982) | 0.03     | 9.99     | 91     |
-| bin_29        | k__Bacteria (UID2565)     | 2.72      | 81.02      | 761      |
-| bin_30         | root (UID1) | 1007.11    | 100.00     | 3898     |
-| bin_31         | k__Bacteria (UID2495)     | 0.00     | 62.49      | 335      |
-| bin_32         | k__Archaea (UID2) | 0.00     | 23.83      | 105     |
-| bin_33         | k__Archaea (UID2)     | 43.52      | 66.13      | 319      |
-| bin_34         | k__Bacteria (UID203) | 84.48     | 67.24     | 706     |
-| bin_35         | k__Bacteria (UID203)     | 19.91      | 91.38      | 393      |
-| bin_36         | k__Bacteria (UID2565) | 3.48     | 53.84     | 637     |
-| bin_37         | p__Euryarchaeota (UID3)     | 1.07      | 78.40      | 65      |
-| bin_38         | k__Bacteria (UID203)  | 29.79     | 68.40     | 549     |
-| bin_39         | k__Bacteria (UID2495)     | 8.74      | 62.10      | 462      |
+| bin_15         | k__Bacteria (UID2982)     | 0.00      | 35.13      | 343 |
+| bin_16         | k__Bacteria (UID2565)     | 7.54      | 73.99      | 472 |
+| bin_17         | k__Bacteria (UID203)      | 1.72      | 30.17      | 219 |
+| bin_18         | p__Euryarchaeota (UID3)   | 0.80      | 35.62      | 126 |
+| bin_19         | p__Euryarchaeota (UID3)   | 32.60     | 73.21      | 517 |
+| bin_20         | o__Actinomycetales (UID1663) | 1.94   | 72.63      | 341 |
+| bin_21         | k__Bacteria (UID203)      | 101.47    | 90.23      | 961 |
+| bin_22         | k__Bacteria (UID2495)     | 0.68      | 80.75      | 245 |
+| bin_23         | k__Bacteria (UID203)      | 0.00      | 6.90       | 69  |
+| bin_24         | k__Bacteria (UID1452)     | 0.00      | 25.48      | 148 |
+| bin_25         | k__Bacteria (UID203)      | 65.40     | 93.65      | 1059|
+| bin_26         | k__Bacteria (UID1453)     | 3.96      | 91.45      |  243|
+| bin_27         | k__Archaea (UID2)         | 187.07    | 90.65      | 1253|
+| bin_28         | k__Bacteria (UID2982)     | 0.03      | 9.99       | 91  |
+| bin_29         | k__Bacteria (UID2565)     | 2.72      | 81.02      | 761 |
+| bin_30         | root (UID1) | 1007.11     | 100.00    | 3898       |
+| bin_31         | k__Bacteria (UID2495)     | 0.00      | 62.49      | 335 |
+| bin_32         | k__Archaea (UID2)         | 0.00      | 23.83      | 105 |
+| bin_33         | k__Archaea (UID2)         | 43.52     | 66.13      | 319 |
+| bin_34         | k__Bacteria (UID203)      | 84.48     | 67.24      | 706 |
+| bin_35         | k__Bacteria (UID203)      | 19.91     | 91.38      | 393 |
+| bin_36         | k__Bacteria (UID2565)     | 3.48      | 53.84      | 637 |
+| bin_37         | p__Euryarchaeota (UID3)   | 1.07      | 78.40      | 65  |
+| bin_38         | k__Bacteria (UID203)      | 29.79     | 68.40      | 549 |
+| bin_39         | k__Bacteria (UID2495)     | 8.74      | 62.10      | 462 |
 
 CheckM, identify the genes in a sequence, as it places a genome (in this case bins) on a tree and then by using phylogenetic analysis, classifies sets of genes that should be present in the genome. It takes into account the contamination and completeness of the sample. Those two values are estimated "by marker genes that are specific to a genome's inferred lineage within a reference genome tree"<sup>4</sup>. (Another value important for CheckM is Strain heterogeneity).
 Contamination and completeness are percentages indicating genome/bin quality. Contamination in a sample can be a result of multiple sources, including the samples themselves during selection or laboratory contamination. 
@@ -217,14 +217,14 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 
 | Bin_ID   | Domain  | CDS     | Contigs | bases   | tRNA    | tmRNA   |rRNA     |Hypothetical proteins |
 |----------|---------|---------|---------|---------|---------|---------|---------|---------|
-| bin_1    | Bacteria| 599     | 154     | 546,193  | 16      |  -      |   -     | 281     |
-| bin_2    | Bacteria| 2226    | 610     | 546,193  | 11      |  1      |   2     | 1132    |
-| bin_3    | Bacteria| 280     | 80      | 291,748  | 4       |  -      |   -     | 158     |
+| bin_1    | Bacteria| 599     | 154     | 546,193 | 16      |  -      |   -     | 281     |
+| bin_2    | Bacteria| 2226    | 610     | 546,193 | 11      |  1      |   2     | 1132    |
+| bin_3    | Bacteria| 280     | 80      | 291,748 | 4       |  -      |   -     | 158     |
 | bin_4    | Bacteria| 1451    | 73      | 1,614,158 | 25      |  1      |   1     | 559     |
-| bin_5    | Bacteria| 221     | 50      | 221,657  | 2       |  1      |   -     | 168     |
+| bin_5    | Bacteria| 221     | 50      | 221,657   | 2       |  1      |   -     | 168     |
 | bin_6    | Bacteria| 2642    | 391     | 3,366,855 | 44      |  1      |   -     | 1219    |
 | bin_7    | Bacteria| 1888    | 389     | 1,918,796 | 7       |  -      |   -     | 761     |
-| bin_8    | Bacteria| 1463    | 364     | 1,535,897 | 10      |  -      |   -     | 484     |
+| bin_8    | Bacteria| 1463    | 364     | 1,535,897| 10      |  -      |   -     | 484     |
 | bin_9    | Bacteria| 2327    | 324     | 2,506,427 | 24      |  -      |   -     | 932     |
 | bin_10   | Bacteria| 263     | 91      | 297,785  | 1       |  -      |   -     | 108     |
 | bin_11   | Bacteria| 944     | 286     | 1,081,942 | 5       |  -      |   -     | 410     |
@@ -233,22 +233,22 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 | bin_14   | Bacteria| 2438    | 147     | 2,488,542 | 30      |  1      |   1     | 832     |
 | bin_15   | Bacteria| 1298    | 343     | 1,287,455 | 11      |  -      |   -     | 775     |
 | bin_16   | Bacteria| 1816    | 472     | 2,290,140 | 21      |  -      |   1     | 797     |
-| bin_17   | Bacteria| 759     | 219     | 800,915  | 2       |  -      |   -     | 245     |
-| bin_18   | Archaea | 571     | 126     | 606,727  | 11      |  -      |   -     | 326     |
+| bin_17   | Bacteria| 759     | 219     | 800,915   | 2       |  -      |   -     | 245     |
+| bin_18   | Archaea | 571     | 126     | 606,727   | 11      |  -      |   -     | 326     |
 | bin_19   | Archaea | 2577    | 517     | 2,666,287 | 45      |  -      |   -     | 1734    |
 | bin_20   | Bacteria| 1779    | 341     | 1,798,163 | 26      |  1      |   -     | 767     |
 | bin_21   | Bacteria| 4907    | 961     | 4,876,190 | 38      |  -      |   -     | 1678    |
 | bin_22   | Bacteria| 1374    | 245     | 1,518,426 | 28      |  1      |   1     | 541     |
-| bin_23   | Bacteria| 217     | 69      | 229,231  | 3       |  -      |   -     | 121     |
-| bin_24   | Bacteria| 486     | 148     | 544,285  |  6      |  -      |   -     | 183     |
+| bin_23   | Bacteria| 217     | 69      | 229,231   | 3       |  -      |   -     | 121     |
+| bin_24   | Bacteria| 486     | 148     | 544,285   |  6      |  -      |   -     | 183     |
 | bin_25   | Bacteria| 5433    | 1059    | 5,134,008 | 57      |  1      |   -     | 3462    |
 | bin_26   | Bacteria| 2324    | 243     | 2,398,337 | 42      |  1      |   1     | 737     |
 | bin_27   | Archaea | 4953    | 1253    | 5,825,203 | 79      |  -      |   -     | 3028    |
-| bin_28   | Bacteria| 307     | 91      | 306,297  | 3       |  -      |   -     | 167     |
+| bin_28   | Bacteria| 307     | 91      | 306,297   | 3       |  -      |   -     | 167     |
 | bin_29   | Bacteria| 3620    | 761     | 4,747,783 | 35      |  1      |   -     | 1932    |
 | bin_30   | Bacteria| 16606   | 3898    | 16,936,861| 281     |  8      |   1     | 6105    |
 | bin_31   | Bacteria| 1667    | 335     | 1,853,862 | 10      |  -      |   -     | 737     |
-| bin_32   | Archaea | 397     | 105     | 387,007  | 1       |  -      |   -     | 265     |
+| bin_32   | Archaea | 397     | 105     | 387,007   | 1       |  -      |   -     | 265     |
 | bin_33   | Archaea | 1769    | 319     | 1,503,966 | 24      |  -      |   1     | 981     |
 | bin_34   | Bacteria| 3387    | 706     | 2,984,538 | 51      |  1      |   1     | 1680    |
 | bin_35   | Bacteria| 2288    | 393     | 2,389,386 | 30      |  -      |   2     | 744     |
@@ -263,7 +263,32 @@ It is important to mention that our bins are mostly prokaryotic organisms (Bacte
 
 
 ***
-### Analyses of activity (expression level & differential activity) of different bins
+### Analyses of activity (expression level & differential expression) of different bins
+
+It is time to analyse the activity of our bins. Initially, we investigated the expression level in each sample for every bin with the help of BWA a tool for mapping low-divergent sequences against a reference
+genome. Then, we examined the differential expression in each bin, by using HTSeq. This tool is used for counting reads that map on genomes and reports the quantitave differences in expression levels between samples. 
+
+You can see our scripts for BWA and HTSeq [here ](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/BWA_script_sample37.sh),[here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/BWA_script_sample39.sh) and [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Htseq_script.sh)
+
+For more reliable results, we filtered our bins and we kept only the ones with completeness above 70 and contamination below 100. So, we ended up with bin 4,6,9,12,13,14,16,20,22,25,26,29 and 35 from bacteria and bin 19 and 37 from archaea.
+
+| Bin_ID   | Domain  | Mapped Reads Oxic| Percentage | Mapped Reads Hypoxic| Percentage |
+|----------|---------|     ---------    |  --------- |        ---------    |  --------- |
+| Bin 4    |Bacteria |   8803           |   0.40%    | 7778                |  0.38%     |
+| Bin 6    |Bacteria |   2984           |   0.14%    | 1938                |  0.09%     |
+| Bin 9    |Bacteria |   4038           |   0.18%    | 13651               |  0.67%     |
+| Bin 12   |Bacteria |   6742           |   0.31%    | 1784                |  0.09%     |
+| Bin 13   |Bacteria |   6015           |   0.27%    | 3667                |  0.18%     |
+| Bin 14   |Bacteria |   5256           |   0.24%    | 6067                |  0.30%     |
+| Bin 16   |Bacteria |   5325           |   0.24%    | 2179                |  0.11%     |
+| Bin 19   |Archaea  |   2296           |   0.10%    | 145                 |  0.01%     |
+| Bin 20   |Bacteria |   5169           |   0.23%    | 5086                |  0.25%     |
+| Bin 22   |Bacteria |   6756           |   0.31%    | 8266                |  0.40%     |
+| Bin 25   |Bacteria |   2977           |   0.13%    | 3088                |  0.15%     |
+| Bin 26   |Bacteria |   5116           |   0.23%    | 986                 |  0.05%     |
+| Bin 29   |Bacteria |   6766           |   0.31%    | 3303                |  0.16%     |
+| Bin 35   |Bacteria |   4225           |   0.30%    | 2871                |  0.14%     |
+| Bin 37   |Archaea  |   6968           |   0.32%    | 6869                |  0.33%     |
 
 
 
