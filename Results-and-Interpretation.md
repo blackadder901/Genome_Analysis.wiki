@@ -192,7 +192,7 @@ CheckM among others,reported the following:
 | bin_28        | k__Bacteria (UID2982) | 0.03     | 9.99     | 91     |
 | bin_29        | k__Bacteria (UID2565)     | 2.72      | 81.02      | 761      |
 | bin_30         | root (UID1) | 1007.11    | 100.00     | 3898     |
-| bin_31         | k__Bacteria (UID2495)     | 62.49     | 62.49      | 335      |
+| bin_31         | k__Bacteria (UID2495)     | 0.00     | 62.49      | 335      |
 | bin_32         | k__Archaea (UID2) | 0.00     | 23.83      | 105     |
 | bin_33         | k__Archaea (UID2)     | 43.52      | 66.13      | 319      |
 | bin_34         | k__Bacteria (UID203) | 84.48     | 67.24     | 706     |
