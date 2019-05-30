@@ -265,12 +265,14 @@ It is important to mention that our bins are mostly prokaryotic organisms (Bacte
 ***
 ### Analyses of activity (expression level & differential expression) of different bins
 
-It is time to analyse the activity of our bins. Initially, we investigated the expression level in each sample for every bin with the help of BWA a tool for mapping low-divergent sequences against a reference
+It is time to analyse the activity of our bins. Initially, we investigated the expression level in each RNA sample for every bin with the help of BWA a tool for mapping low-divergent sequences against a reference
 genome. Then, we examined the differential expression in each bin, by using HTSeq. This tool is used for counting reads that map on genomes and reports the quantitave differences in expression levels between samples. 
 
 You can see our scripts for BWA and HTSeq [here ](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/BWA_script_sample37.sh),[here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/BWA_script_sample39.sh) and [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Htseq_script.sh)
 
 For more reliable results, we filtered our bins and we kept only the ones with completeness above 70 and contamination below 100. So, we ended up with bin 4,6,9,12,13,14,16,20,22,25,26,29 and 35 from bacteria and bin 19 and 37 from archaea.
+
+ΒWA reported the following:
 
 | Bin_ID   | Domain  | Mapped Reads Oxic| Percentage | Mapped Reads Hypoxic| Percentage |
 |----------|---------|     ---------    |  --------- |        ---------    |  --------- |
@@ -289,6 +291,111 @@ For more reliable results, we filtered our bins and we kept only the ones with c
 | Bin 29   |Bacteria |   6766           |   0.31%    | 3303                |  0.16%     |
 | Bin 35   |Bacteria |   4225           |   0.30%    | 2871                |  0.14%     |
 | Bin 37   |Archaea  |   6968           |   0.32%    | 6869                |  0.33%     |
+
+HTSeq results for each bin (We present the top 10 hits):
+
+**Bin 4**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| DNA repair protein RadA         |   137      |    15    |
+|  30S ribosomal protein S19        |    78     |    102    |
+|   hypothetical protein       |    3     |     96   |
+|   TonB-dependent receptor SusC       |  15       |   64     |
+| Chaperone protein DnaK         |    19     |    51    |
+|   hypothetical protein       |    1     |     47   |
+|  Lon protease  2      |    2     |   46     |
+|  hypothetical protein      |    41     |   21     |
+|  putative zinc protease      |    4     |   40     |
+|  hypothetical protein      |    2     |   39    |
+
+**Bin 6**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| 60 kDa chaperonin 1         |   10      |    14    |
+|  hypothetical protein       |    3     |    13    |
+|   hypothetical protein       |    3     |     96   |
+|   Creatinine amidohydrolase       |  10       |   10     |
+| Elongation factor Tu        |    8     |    7    |
+|   60 kDa chaperonin 1       |    8     |     7   |
+|  DNA-directed RNA polymerase subunit beta      |    6     |   3     |
+|  hypothetical protein      |    41     |   21     |
+| Putative tyrosine-protein kinase YveL    |    0     |  6     |
+
+**Bin 9**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein         |   205      |    0    |
+|  hypothetical protein       |    16     |    97    |
+|   hypothetical protein       |    11     |     92   |
+|   Isocitrate dehydrogenase [NADP]       |  3       |   77     |
+| hypothetical protein        |    73     |   43    |
+|   hypothetical protein     |    1     |     73   |
+|  NADH-quinone oxidoreductase subunit L      |  5    |   70     |
+|  hypothetical protein      |    8     |   66   |
+| hypothetical protein      |    3     |  65     |
+| hypothetical protein      |    2    |  65     |
+
+**Bin 12**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| Elongation factor Tu        |   71      |    17    |
+|  60 kDa chaperonin 1      |    58     |    14    |
+|   hypothetical protein       |    16     |     42   |
+|   Aminodeoxychorismate synthase component 1       |  3       |  41     |
+| Ferredoxin       |    40     |   32   |
+|   6'''-hydroxyparomomycin C oxidase     |    6     |     31   |
+|  30S ribosomal protein S1     |  29    |   3     |
+|  50S ribosomal protein L10     |   28    |   1   |
+| Ribulose bisphosphate carboxylase large chain 2     |   26    |  9     |
+| 30S ribosomal protein S10      |    22    |  0     |
+
+**Bin 13**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| Arylsulfatase    |  138      |    366    |
+|  SCO1 protein      |    114     |    294    |
+|   hypothetical protein       |    142     |     22  |
+|   hypothetical protein       |  72       |  16     |
+| hypothetical protein      |    0     |   18   |
+|   hypothetical protein     |    14     |    2   |
+|  hypothetical protein     |  14    |   0     |
+|  Elongation factor Tu    |   11    |  4  |
+| hypothetical protein     |   11    |  0     |
+| hypothetical protein      |    7  | 11     |
+
+**Bin 14**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| 60 kDa chaperonin    |  44      |    42  |
+|  3-hydroxylaminophenol mutase     |    1    |    43   |
+|   hypothetical protein       |    0     |     38  |
+|   hypothetical protein       |  0       |  37     |
+| D-alanyl-D-alanine carboxypeptidase DacC      |    37     |   5   |
+|  Isocitrate lyase     |    1     |   33  |
+|  hypothetical protein     |  7    |   25     |
+|  hypothetical protein    |  0    |  24  |
+| Poly(3-hydroxyalkanoate) polymerase subunit PhaE    |   0    | 24     |
+| Methylmalonyl-CoA carboxyltransferase 5S subunit     |    2  | 21     |
+
+**Bin 16**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein   |  4       |    27  |
+|  Phosphoglycerate kinase     |    25    |    2   |
+|   RNA polymerase principal sigma factor HrdA      |   25    |     13 |
+|   hypothetical protein       |  25      |  12     |
+| Aliphatic amidase expression-regulating protein      |    0     |   23  |
+|  Thioredoxin     |    16     |   3  |
+|  hypothetical protein     |  9    |   15     |
+|  Membrane lipoprotein TmpC   |  13    |  13 |
+| 3-oxoacyl-[acyl-carrier-protein] synthase 2    |   8    | 11     |
 
 
 
