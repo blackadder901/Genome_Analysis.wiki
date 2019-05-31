@@ -257,7 +257,7 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 | bin_38   | Bacteria| 2116    | 549     | 2,232,310 | 15      |  1      |   -     | 863     |
 | bin_39   | Bacteria| 2266    | 462     | 2,327,820 | 19      |  -      |   -     | 1145    |
 
-Prokka with the help of external prediction tools can identify the position of genetic material within contigs and then compare the result in well-known databases. Initially, it predicts Coding sequences (CDS), Ribosomal RNA genes (rRNA), Transfer RNA genes, Signal leader peptides and Non-coding RNA and after the identification phase, associates the result with a large number of protein sequence databases<sup>5</sup>. In the case where, no matches are found in any database, Prokka labels the specific sequence as "hypothetical protein".
+Prokka with the help of external prediction tools can identify the position of genetic material within contigs and then compare the result in well-known databases. Initially, it predicts Coding sequences (CDS), Ribosomal RNA genes (rRNA), Transfer RNA genes (tRNA), Signal leader peptides and Non-coding RNA and after the identification phase, associates the result with a large number of protein sequence databases<sup>5</sup>. In the case where, no matches are found in any database, Prokka labels the specific sequence as "hypothetical protein".
 
 It is important to mention that our bins are mostly prokaryotic organisms (Bacteria and Archaea). Identifying genetic material in prokaryotes is a much easier process than in eukaryotes, as eykaryotic organisms are considered to be more complex, with a larger amount of coding (or non-coding) proteins and very rich in repetitive sequences ('low-complexity’ sequences and transposable elements)<sup>6</sup>.
 
@@ -347,7 +347,7 @@ Our bins are closely related and form a clade. All closely related organisms are
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin6.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. The phylogeny of this bin was questioning and not very helpful as a neighbor organism is the bacterium Xylella fastidiosa, a plant pathogen bacterium.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. The phylogeny of this bin was questionable and not very helpful as a neighbor organism is the bacterium Xylella fastidiosa, a plant pathogen bacterium.
 
 **Bin 9**
 
@@ -368,7 +368,7 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin9.png)
 
-All closely related organisms are aerobic marine bacteria. For example, Acidobacterium capsulatum is a aerobic organism able to use a variety of carbon sources.
+All closely related organisms are aerobic marine bacteria. For example, Acidobacterium capsulatum is an aerobic organism able to use a variety of carbon sources.
 
 
 **Bin 12**
@@ -432,7 +432,7 @@ All closely related organisms are marine bacteria. Especially Allochromatium vin
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin14.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example Pedosphaera parvula, an abundant in a large variety of aquatic ecosystems bacterium, which is specialized to the utilization of sugars.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example Pedosphaera parvula, an abundant bacterium in a variety of aquatic ecosystems, which is specialized to the utilization of sugars.
 
 **Bin 16**
 
@@ -452,7 +452,7 @@ Our bins are closely related and form a clade. All closely related organisms are
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin16.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example, Roseobacter denitrificans has the capability for anaerobic anoxygenic photosynthesis.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example, Roseobacter denitrificans has the capability of anaerobic anoxygenic photosynthesis.
 
 **Bin 19**
 
@@ -515,7 +515,7 @@ All closely related organisms are marine bacteria. For example, Thermomonospora 
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin22.png)
 
-Our bins are closely related and form a clade. All closely related organisms are green sulfur bacteria. For example, Chloroherpeton thalassium is a photolithotroph, obtaining energy by anoxygenic photosynthesis using sulfide or sulfur as the electron donor.
+Our bins are closely related and form a clade. All closely related organisms are green sulfur bacteria. For example, Chloroherpeton thalassium is a photolithotroph, that obtains energy by anoxygenic photosynthesis using sulfide or sulfur as the electron donor.
 
 **Bin 25**
 
@@ -616,9 +616,9 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 
 **The phylogenetic analysis has already completed -- Check bin 19**
 
-Primarily we observer that the HTSeq count reads are in accordance with the BWA percentages in our samples. That is a good sign regarding those two analyses. We managed to find, count and output the top ten proteins present in every gff file but we don't have a clear view in specific proteins affecting the metabolic pathways of genes especially in the hypoxic zone, as we got a number of hypothetical proteins as well. However, we reported a number of significant proteins both in the oxic and hypoxic samples. Proteins, that show to act on low temperatures, oxidative stress and glucose/starch degradation.
+Primarily we observe that the HTSeq count reads are in accordance with the BWA percentages in our samples. That is a good sign regarding those two analyses. We managed to find, count and output the top ten proteins present in every gff file but we don't have a clear view in specific proteins affecting the metabolic pathways of genes especially in the hypoxic zone, as we got a number of hypothetical proteins as well. However, we reported a number of significant proteins both in the oxic and hypoxic samples. Proteins, that show to act on low temperatures, oxidative stress,glucose/starch degradation and ion pumps.
 
-We produced a phylogeny for each bin and we mainly notice that the taxonomic placement performed by Phylophlan was in accordance with the CheckM report (except bin 29). Every bin seems to be in the right place and with the right neighbors, mostly bacteria (uncultivated, sulfur, photosynthetic, etc) living in marine environments. 
+We produced a phylogeny for each bin and we mainly noticed that the taxonomic placement performed by Phylophlan was in accordance with the CheckM report (except for bin 29). Every bin seems to be in the right place and with the right neighbors, mostly bacteria (uncultivated, sulfur, photosynthetic, etc) living in marine environments. 
 
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
