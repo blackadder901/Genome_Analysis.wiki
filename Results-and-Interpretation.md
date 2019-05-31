@@ -25,9 +25,9 @@ As follows in this report, we present our results and conclusions for the follow
 
 * Functional annotation
 
-* Analyses of activity (expression level & differential expression) of different bins
-
 * Basic phylogenetic placement of bins (Taxonomic ID).
+
+* Analyses of activity (expression level & differential expression) of different bins
 
 ***
 
@@ -260,6 +260,10 @@ As we mentioned earlier, Prokka outputs a number of useful features regarding po
 Prokka with the help of external prediction tools can identify the position of genetic material within contigs and then compare the result in well-known databases. Initially, it predicts Coding sequences (CDS), Ribosomal RNA genes (rRNA), Transfer RNA genes, Signal leader peptides and Non-coding RNA and after the identification phase, associates the result with a large number of protein sequence databases<sup>5</sup>. In the case where, no matches are found in any database, Prokka labels the specific sequence as "hypothetical protein".
 
 It is important to mention that our bins are mostly prokaryotic organisms (Bacteria and Archaea). Identifying genetic material in prokaryotes is a much easier process than in eukaryotes, as eykaryotic organisms are considered to be more complex, with a larger amount of coding (or non-coding) proteins and very rich in repetitive sequences ('low-complexity’ sequences and transposable elements)<sup>6</sup>.
+
+
+***
+### Basic phylogenetic placement of bins (Taxonomic ID).
 
 
 ***
