@@ -323,11 +323,11 @@ HTSeq results for each bin (We present the top 10 hits):
 |  putative zinc protease      |    4     |   40     |
 |  hypothetical protein      |    2     |   39    |
 
-**Notable Proteins**: TonB-dependent receptor SusC (Involved in the pathway of starch degradation), Lon protease  2 (Required for cellular homeostasis and for survival from DNA damage and developmental changes induced by stress.)
+**Notable Proteins**: TonB-dependent receptor SusC (Involved in the process of starch degradation), Lon protease  2 (Required for cellular homeostasis and for survival from DNA damage and developmental changes induced by stress<sup>7</sup>)
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin4.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is an aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example, Thermomonospora curvata is an aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
 
 **Bin 6**
 
@@ -343,7 +343,7 @@ Our bins are closely related and form a clade. All closely related organisms are
 |  hypothetical protein      |    41     |   21     |
 | Putative tyrosine-protein kinase YveL    |    0     |  6     |
 
-**Notable Proteins**: 60 kDa chaperonin 1 (Prevents misfolding and promotes the refolding and proper assembly of unfolded polypeptides generated under stress conditions)
+**Notable Proteins**: 60 kDa chaperonin 1 (Prevents misfolding and promotes the refolding and proper assembly of unfolded polypeptides generated under stress conditions<sup>8</sup>)
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin6.png)
 
@@ -368,7 +368,7 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin9.png)
 
-All closely related organisms are aerobic marine bacteria. Especially, Acidobacterium capsulatum is a aerobic organism able to use a variety of carbon sources and to grow up to pH 6.0.
+All closely related organisms are aerobic marine bacteria. For example, Acidobacterium capsulatum is a aerobic organism able to use a variety of carbon sources.
 
 
 **Bin 12**
@@ -390,7 +390,7 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin12.png)
 
-All closely related organisms are rare marine bacteria. Especially,Candidatus Kuenenia stuttgartiensis is an uncultured bacterium capable of anaerobic ammonium oxidation
+All closely related organisms are rare marine bacteria. For example, Candidatus Kuenenia stuttgartiensis is an uncultured bacterium capable of anaerobic ammonium oxidation.
 
 **Bin 13**
 
@@ -432,7 +432,7 @@ All closely related organisms are marine bacteria. Especially Allochromatium vin
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin14.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially Pedosphaera parvula, an abundant and active in a large variety of aquatic and terrestrial ecosystems bacterium, which is specialized to the utilization of sugars.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example Pedosphaera parvula, an abundant in a large variety of aquatic ecosystems bacterium, which is specialized to the utilization of sugars.
 
 **Bin 16**
 
@@ -448,11 +448,11 @@ Our bins are closely related and form a clade. All closely related organisms are
 |  Membrane lipoprotein TmpC   |  13    |  13 |
 | 3-oxoacyl-[acyl-carrier-protein] synthase 2    |   8    | 11     |
 
-**Notable Proteins**: Thioredoxin (Participates in various redox reactions and catalyzes dithiol-disulfide exchange reactions)
+**Notable Proteins**: Thioredoxin (Participates in various redox reactions and catalyzes dithiol-disulfide exchange reactions<sup>9</sup>)
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin16.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially Roseobacter denitrificans has the capability for anaerobic anoxygenic photosynthesis.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. For example, Roseobacter denitrificans has the capability for anaerobic anoxygenic photosynthesis.
 
 **Bin 19**
 
@@ -473,7 +473,7 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin19.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine archaea living in extreme enviroments. Especially, Haloterrigena turkmenica is an aerobic chemo organotrophic archeon originally found in Turkish salt lakes.
+Our bins are closely related and form a clade. All closely related organisms are marine archaea living in extreme enviroments. Especially, Haloterrigena turkmenica is an aerobic chemo organotrophic archeon found in Turkish salt lakes.
 
 **Bin 20**
 
@@ -490,11 +490,11 @@ Our bins are closely related and form a clade. All closely related organisms are
 | 3-methylmercaptopropionyl-CoA dehydrogenase    |   7    | 15   |
 | 60 kDa chaperonin 2   |   14    | 7     |
 
-**Notable Proteins**: 3-methylmercaptopropionyl-CoA dehydrogenase (Involved in the assimilation of dimethylsulphoniopropionate, an important compound in the fixation of carbon in marine phytoplankton), 60 kDa chaperonin 2 
+**Notable Proteins**: 3-methylmercaptopropionyl-CoA dehydrogenase (Involved in the assimilation of dimethylsulphoniopropionate, a compound in the fixation of carbon in marine phytoplankton<sup>10</sup>), 60 kDa chaperonin 2 
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin20.png)
 
-All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is an aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
+All closely related organisms are marine bacteria. For example, Thermomonospora curvata is an aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
 
 **Bin 22**
 
@@ -532,7 +532,7 @@ Our bins are closely related and form a clade. All closely related organisms are
 | Elongation factor Tu    |   4    | 12   |
 | Ammonia channel  |   2    | 12  |
 
-**Notable Proteins**:3-methylmercaptopropionyl-CoA dehydrogenase, Dimethlysulfonioproprionate lyase DddP (Able to cleave dimethlysulfonioproprionate (DMSP), releasing dimethyl sulfide (DMS). DMS is the principal form by which sulfur is transported from oceans to the atmosphere. The real activity of the protein is however subject to debate)
+**Notable Proteins**:3-methylmercaptopropionyl-CoA dehydrogenase, Dimethlysulfonioproprionate lyase DddP (Able to cleave dimethlysulfonioproprionate (DMSP), releasing dimethyl sulfide (DMS). DMS is the principal form by which sulfur is transported from oceans to the atmosphere. The real activity of the protein is however subject to debate<sup>11</sup>)
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin25.png)
 
@@ -576,7 +576,7 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin29.png)
 
-An unexpected result, as bin 29 was characterized from CheckM as bacteria, but the phylogeny showed the archaeal organism Halobacterium salinarum as a close neighbor.
+An unexpected result, as bin 29 was characterized from CheckM as bacteria, but the phylogeny showed the archaeal organism Halobacterium salinarum as a close neighbor. A possible solution could be to analyze the bin again with Prokka, but this time specify the --kingdom Archaea  option.
 
 **Bin 35**
 
@@ -593,7 +593,7 @@ An unexpected result, as bin 29 was characterized from CheckM as bacteria, but t
 | Elongation factor Tu   |   14   | 8   |
 | 3-oxoacyl-[acyl-carrier-protein] reductase FabG  |   0    |14  |
 
-**Notable Proteins**: F420H(2)-dependent quinone reductase (Involved in a F420-dependent anti-oxidant mechanism that protects M.tuberculosis against oxidative stress and bactericidal agents)
+**Notable Proteins**: F420H(2)-dependent quinone reductase (Involved in a anti-oxidant mechanism that protects against oxidative stress and bactericidal agents<sup>12</sup>)
 
 **The phylogenetic analysis has already completed -- Check bin 25**
 
@@ -616,6 +616,10 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 
 **The phylogenetic analysis has already completed -- Check bin 19**
 
+Primarily we observer that the HTSeq count reads are in accordance with the BWA percentages in our samples. That is a good sign regarding those two analyses. We managed to find, count and output the top ten proteins present in every gff file but we don't have a clear view in specific proteins affecting the metabolic pathways of genes especially in the hypoxic zone, as we got a number of hypothetical proteins as well. However, we reported a number of significant proteins both in the oxic and hypoxic samples. Proteins, that show to act on low temperatures, oxidative stress and glucose/starch degradation.
+
+We produced a phylogeny for each bin and we mainly notice that the taxonomic placement performed by Phylophlan was in accordance with the CheckM report (except bin 29). Every bin seems to be in the right place and with the right neighbors, mostly bacteria (uncultivated, sulfur, photosynthetic, etc) living in marine environments. 
+
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
 2. De Wit P et al. The simple fool's guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis. Mol Ecol Resour. 2012 Nov;12(6):1058-67. doi: 10.1111/1755-0998.12003.
@@ -623,3 +627,9 @@ This bin contains many hypothetical proteins, thus we have no insight in notable
 4. Parks et al. CheckM: assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes (2015). Genome Res. 25:1043-1055. doi: 10.1101/gr.186072.114.
 5. Seemann. Prokka: rapid prokaryotic genome annotation (2014). Bioinformatics 30(14):2068–2069. https://doi.org/10.1093/bioinformatics/btu153.
 6. Mark Yandell et al. A beginner’s guide to eukaryotic genome annotation. Nat Rev Genet. 2012 Apr 18;13(5):329-42. doi: 10.1038/nrg3174.
+7. https://www.uniprot.org/uniprot/P42425
+8. https://www.uniprot.org/uniprot/A1AJ51
+9. https://www.uniprot.org/uniprot/P0AA25
+10. https://www.uniprot.org/uniprot/Q5LLW7
+11. https://www.uniprot.org/uniprot/A3SK19
+12. https://www.uniprot.org/uniprot/P9WP11
