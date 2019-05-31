@@ -327,7 +327,7 @@ HTSeq results for each bin (We present the top 10 hits):
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin4.png)
 
-Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is an aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
 
 **Bin 6**
 
@@ -364,7 +364,7 @@ Our bins are closely related and form a clade. All closely related organisms are
 | hypothetical protein      |    3     |  65     |
 | hypothetical protein      |    2    |  65     |
 
-This bin produced many hypothetical proteins, thus we have no insight in notable proteins.
+This bin contains many hypothetical proteins, thus we have no insight in notable proteins.
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin9.png)
 
@@ -386,6 +386,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Ribulose bisphosphate carboxylase large chain 2     |   26    |  9     |
 | 30S ribosomal protein S10      |    22    |  0     |
 
+**Notable Proteins**: 60 kDa chaperonin 1
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin12.png)
+
+All closely related organisms are rare marine bacteria. Especially,Candidatus Kuenenia stuttgartiensis is an uncultured bacterium capable of anaerobic ammonium oxidation
+
 **Bin 13**
 
 | Product  |   Oxic  | Hypoxic|
@@ -400,6 +406,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 |  Elongation factor Tu    |   11    |  4  |
 | hypothetical protein     |   11    |  0     |
 | hypothetical protein      |    7  | 11     |
+
+This bin contains many hypothetical proteins, thus we have no insight in notable proteins.
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin13.png)
+
+All closely related organisms are marine bacteria. Especially Allochromatium vinosum is a sulfur-oxidizing anoxygenic phototroph.
 
 **Bin 14**
 
@@ -416,6 +428,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Poly(3-hydroxyalkanoate) polymerase subunit PhaE    |   0    | 24     |
 | Methylmalonyl-CoA carboxyltransferase 5S subunit     |    2  | 21     |
 
+**Notable Proteins**: 60 kDa chaperonin 1, Isocitrate lyase
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin14.png)
+
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially Pedosphaera parvula, an abundant and active in a large variety of aquatic and terrestrial ecosystems bacterium, which is specialized to the utilization of sugars.
+
 **Bin 16**
 
 | Product  |   Oxic  | Hypoxic|
@@ -429,6 +447,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 |  hypothetical protein     |  9    |   15     |
 |  Membrane lipoprotein TmpC   |  13    |  13 |
 | 3-oxoacyl-[acyl-carrier-protein] synthase 2    |   8    | 11     |
+
+**Notable Proteins**: Thioredoxin (Participates in various redox reactions and catalyzes dithiol-disulfide exchange reactions)
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin16.png)
+
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially Roseobacter denitrificans has the capability for anaerobic anoxygenic photosynthesis.
 
 **Bin 19**
 
@@ -445,6 +469,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Digeranylgeranylglyceryl phosphate synthase    |   11    | 0     |
 | 50S ribosomal protein L29   |   10    | 0     |
 
+This bin contains many hypothetical proteins, thus we have no insight in notable proteins. Apart from that, the activity in the hypoxic sample is almost insignificant.
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin19.png)
+
+Our bins are closely related and form a clade. All closely related organisms are marine archaea living in extreme enviroments. Especially, Haloterrigena turkmenica is an aerobic chemo organotrophic archeon originally found in Turkish salt lakes.
+
 **Bin 20**
 
 | Product  |   Oxic  | Hypoxic|
@@ -459,6 +489,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 |  Elongation factor Tu  |  19    |  14 |
 | 3-methylmercaptopropionyl-CoA dehydrogenase    |   7    | 15   |
 | 60 kDa chaperonin 2   |   14    | 7     |
+
+**Notable Proteins**: 3-methylmercaptopropionyl-CoA dehydrogenase (Involved in the assimilation of dimethylsulphoniopropionate, an important compound in the fixation of carbon in marine phytoplankton), 60 kDa chaperonin 2 
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin20.png)
+
+All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is an aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
 
 **Bin 22**
 
@@ -475,6 +511,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Glycerol-3-phosphate dehydrogenase [NAD(P)+]    |   0    | 33   |
 | 60 kDa chaperonin  |   32    | 31  |
 
+**Notable Proteins**: 60 kDa chaperonin, Lon protease 2
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin22.png)
+
+Our bins are closely related and form a clade. All closely related organisms are green sulfur bacteria. For example, Chloroherpeton thalassium is a photolithotroph, obtaining energy by anoxygenic photosynthesis using sulfide or sulfur as the electron donor.
+
 **Bin 25**
 
 | Product  |   Oxic  | Hypoxic|
@@ -489,6 +531,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 |  Ammonia channel  |  5   |  14 |
 | Elongation factor Tu    |   4    | 12   |
 | Ammonia channel  |   2    | 12  |
+
+**Notable Proteins**:3-methylmercaptopropionyl-CoA dehydrogenase, Dimethlysulfonioproprionate lyase DddP (Able to cleave dimethlysulfonioproprionate (DMSP), releasing dimethyl sulfide (DMS). DMS is the principal form by which sulfur is transported from oceans to the atmosphere. The real activity of the protein is however subject to debate)
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin25.png)
+
+All closely related organisms are uncultivated bacteria and very little is known other than their taxonomic characterization.
 
 **Bin 26**
 
@@ -505,6 +553,10 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Putative amidase AmiD    |   5   | 11   |
 | DNA-directed RNA polymerase subunit beta  |   10    | 4  |
 
+**Notable Proteins**:60 kDa chaperonin 1
+
+**The phylogenetic analysis has already completed -- Check bin 14**
+
 **Bin 29**
 
 | Product  |   Oxic  | Hypoxic|
@@ -519,6 +571,12 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Putative S-adenosyl-L-methionine-dependent methyltransferase|  22  |  6 |
 | hypothetical protein   |   19   | 0   |
 | hypothetical protein  |   14    |1  |
+
+This bin contains many hypothetical proteins, thus we have no insight in notable proteins.
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin29.png)
+
+An unexpected result, as bin 29 was characterized from CheckM as bacteria, but the phylogeny showed the archaeal organism Halobacterium salinarum as a close neighbor.
 
 **Bin 35**
 
@@ -535,6 +593,10 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Elongation factor Tu   |   14   | 8   |
 | 3-oxoacyl-[acyl-carrier-protein] reductase FabG  |   0    |14  |
 
+**Notable Proteins**: F420H(2)-dependent quinone reductase (Involved in a F420-dependent anti-oxidant mechanism that protects M.tuberculosis against oxidative stress and bactericidal agents)
+
+**The phylogenetic analysis has already completed -- Check bin 25**
+
 **Bin 37**
 
 | Product  |   Oxic  | Hypoxic|
@@ -550,7 +612,9 @@ All closely related organisms are aerobic marine bacteria. Especially, Acidobact
 | Transcription initiation factor IIB  |   51   |2   |
 | hypothetical protein  |   13    |48 |
 
+This bin contains many hypothetical proteins, thus we have no insight in notable proteins.
 
+**The phylogenetic analysis has already completed -- Check bin 19**
 
 ## References
 1. https://support.illumina.com/bulletins/2016/04/fastq-files-explained.html
