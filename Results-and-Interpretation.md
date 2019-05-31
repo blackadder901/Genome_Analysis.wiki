@@ -276,18 +276,6 @@ We can observe bins grouping together forming closely related neighbors, as well
 
 For more information and deeper understanding of the phylogenetic placement of each bin, take a look of the next block, Analyses of activity of different bins.
 
-
-
-
-
-
-
-
-
-
-
-
-
 ***
 ### Analyses of activity (expression level & differential expression) of different bins
 
@@ -339,7 +327,7 @@ HTSeq results for each bin (We present the top 10 hits):
 
 ![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin4.png)
 
-All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
 
 **Bin 6**
 
@@ -355,6 +343,12 @@ All closely related organisms are marine bacteria. Especially "Thermomonospora c
 |  hypothetical protein      |    41     |   21     |
 | Putative tyrosine-protein kinase YveL    |    0     |  6     |
 
+**Notable Proteins**: 60 kDa chaperonin 1 (Prevents misfolding and promotes the refolding and proper assembly of unfolded polypeptides generated under stress conditions)
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin6.png)
+
+Our bins are closely related and form a clade. All closely related organisms are marine bacteria. The phylogeny of this bin was questioning and not very helpful as a neighbor organism is the bacterium Xylella fastidiosa, a plant pathogen bacterium.
+
 **Bin 9**
 
 | Product  |   Oxic  | Hypoxic|
@@ -369,6 +363,13 @@ All closely related organisms are marine bacteria. Especially "Thermomonospora c
 |  hypothetical protein      |    8     |   66   |
 | hypothetical protein      |    3     |  65     |
 | hypothetical protein      |    2    |  65     |
+
+This bin produced many hypothetical proteins, thus we have no insight in notable proteins.
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin9.png)
+
+All closely related organisms are aerobic marine bacteria. Especially, Acidobacterium capsulatum is a aerobic organism able to use a variety of carbon sources and to grow up to pH 6.0.
+
 
 **Bin 12**
 
