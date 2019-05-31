@@ -397,6 +397,126 @@ HTSeq results for each bin (We present the top 10 hits):
 |  Membrane lipoprotein TmpC   |  13    |  13 |
 | 3-oxoacyl-[acyl-carrier-protein] synthase 2    |   8    | 11     |
 
+**Bin 19**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein   |  49       |    0  |
+|  hypothetical protein   |   18    |    0   |
+|   hypothetical protein      |   16    |     0 |
+|   Glycosyltransferase AglJ      |  15      |  10     |
+| hypothetical protein |    15     |   0  |
+|   hypothetical protein    |    15     |  0  |
+|  hypothetical protein     |  13    |   0     |
+|  Elongation factor 1-alpha  |  8    |  11 |
+| Digeranylgeranylglyceryl phosphate synthase    |   11    | 0     |
+| 50S ribosomal protein L29   |   10    | 0     |
+
+**Bin 20**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein   |  375       |    154  |
+|  hypothetical protein   |   79    |    92   |
+|   DNA topoisomerase      |   0    |     90 |
+|   hypothetical protein      |  5      |  33     |
+|Bifunctional IPC transferase and DIPP synthase |    20    |   29 |
+|   Elongation factor G    |    15     |  26  |
+|  Ammonia channel     |  3    |   20     |
+|  Elongation factor Tu  |  19    |  14 |
+| 3-methylmercaptopropionyl-CoA dehydrogenase    |   7    | 15   |
+| 60 kDa chaperonin 2   |   14    | 7     |
+
+**Bin 22**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| 50S ribosomal protein L35   |  55       |    113  |
+|  Chaperone protein DnaK |   74    |    110   |
+|   hypothetical protein     |   17   |     67 |
+|   hypothetical protein      |  13      |  60     |
+|Lon protease 2 |    52    |   58 |
+|   Elongation factor Tu   |    37     |  53  |
+|  DNA-directed RNA polymerase subunit beta     |  23    |   35     |
+|  50S ribosomal protein L20  |  12    |  33 |
+| Glycerol-3-phosphate dehydrogenase [NAD(P)+]    |   0    | 33   |
+| 60 kDa chaperonin  |   32    | 31  |
+
+**Bin 25**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein   |  30       |    64  |
+|  Leu/Ile/Val-binding protein |   34    |    42   |
+|   Short-chain-enoyl-CoA hydratase     |   20   |  33 |
+|   Elongation factor Tu    |  13      |  23     |
+|  hypothetical protein |    7    |   20 |
+|   Dimethlysulfonioproprionate lyase DddP   |    1    |  18  |
+|  3-methylmercaptopropionyl-CoA dehydrogenase     | 5   |   16     |
+|  Ammonia channel  |  5   |  14 |
+| Elongation factor Tu    |   4    | 12   |
+| Ammonia channel  |   2    | 12  |
+
+**Bin 26**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| Light-harvesting protein B-870 beta chain |  462       |    17  |
+|  Light-harvesting protein B-870 alpha chain |   101    |   0  |
+|   Chaperone protein DnaK    |   33  |  1 |
+|   Elongation factor Tu    |  26     | 11     |
+|  Elongation factor G |    24   |   6 |
+|   60 kDa chaperonin 1  |    17    | 4  |
+|  30S ribosomal protein S12    | 15  |   0     |
+|  DNA-directed RNA polymerase subunit beta |  11   |  2 |
+| Putative amidase AmiD    |   5   | 11   |
+| DNA-directed RNA polymerase subunit beta  |   10    | 4  |
+
+**Bin 29**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein |  58       |    74  |
+|  hypothetical protein|   73    |   14  |
+|  hypothetical protein    |  60  |  34 |
+|   hypothetical protein   |  43     | 15    |
+| hypothetical protein |    39   |   9 |
+|   hypothetical protein |    3    | 26  |
+| Glutamate-1-semialdehyde 2%2C1-aminomutase   | 2  |   24     |
+| Putative S-adenosyl-L-methionine-dependent methyltransferase|  22  |  6 |
+| hypothetical protein   |   19   | 0   |
+| hypothetical protein  |   14    |1  |
+
+**Bin 35**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| F420H(2)-dependent quinone reductase |  33  |  226  |
+|  Endoribonuclease YbeY|   14    |  56  |
+|  Dipeptidyl aminopeptidase 4    |  8  |  30 |
+|   Chaperone protein DnaK   |  28     | 8    |
+| DNA-directed RNA polymerase subunit beta |    11   |  24 |
+|   hypothetical protein |    0    | 22  |
+| 2-hydroxy-3-oxopropionate reductase   | 2  |   20     |
+| ATP-dependent Clp protease ATP-binding subunit ClpC1 |  16 | 5 |
+| Elongation factor Tu   |   14   | 8   |
+| 3-oxoacyl-[acyl-carrier-protein] reductase FabG  |   0    |14  |
+
+**Bin 37**
+
+| Product  |   Oxic  | Hypoxic|
+|----------|---------|--------|
+| hypothetical protein |  421  |  162  |
+|  hypothetical protein|   192    |  72  |
+|  hypothetical protein    |  49  |  101 |
+|  Elongation factor 1-alpha   |  33   | 79   |
+| Chaperone protein DnaK |    66   |  70 |
+|   hypothetical protein |   53   |66 |
+| hypothetical protein  | 25  |   57    |
+| hypothetical protein|  24 | 51 |
+| Transcription initiation factor IIB  |   51   |2   |
+| hypothetical protein  |   13    |48 |
+
 
 
 ## References
