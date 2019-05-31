@@ -335,6 +335,12 @@ HTSeq results for each bin (We present the top 10 hits):
 |  putative zinc protease      |    4     |   40     |
 |  hypothetical protein      |    2     |   39    |
 
+**Notable Proteins**: TonB-dependent receptor SusC (Involved in the pathway of starch degradation), Lon protease  2 (Required for cellular homeostasis and for survival from DNA damage and developmental changes induced by stress.)
+
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/bin4.png)
+
+All closely related organisms are marine bacteria. Especially "Thermomonospora curvata" is aerobic bacterium and can utilize many organic compounds present in the natural environment, such as cellulose starch.
+
 **Bin 6**
 
 | Product  |   Oxic  | Hypoxic|
