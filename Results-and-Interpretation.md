@@ -265,6 +265,28 @@ It is important to mention that our bins are mostly prokaryotic organisms (Bacte
 ***
 ### Basic phylogenetic placement of bins (Taxonomic ID).
 
+In order to examine the evolutionary history and the relationships of our organisms we must create a phylogeny. That way, we will be able to observe the evolutionary history of our bins, their heritable traits and other closely related organisms.
+
+For this task we used Phylophlan, a tool which is used for reconstructing phylogenetic trees and it is especially indicated for metagenomic analyses. You can see our script for Phylophlan [here](https://github.com/blackadder901/Genome_Analysis/blob/master/Scripts/Phylophlan_script)
+
+We inserted our bins in the tree of life and Phylophlan produced the following tree:
+![](https://github.com/blackadder901/Genome_Analysis/blob/master/Results/Phylogenetic%20placement/Tree%20of%20life.png)
+
+We can observe bins grouping together forming closely related neighbors, as well as bins creating their own clade. This is logical as our genomes reside in the same environment and they are closely related. 
+
+For more information and deeper understanding of the phylogenetic placement of each bin, take a look of the next block, Analyses of activity of different bins.
+
+
+
+
+
+
+
+
+
+
+
+
 
 ***
 ### Analyses of activity (expression level & differential expression) of different bins
